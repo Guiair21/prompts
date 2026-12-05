@@ -1,7 +1,7 @@
 /* Aviso de cookies + Meta Pixel das páginas de material da DM (@euguicarlos).
    Conjunto de dados "Gui da Silva | Direção Criativa com IA" (mesmo pixel do e-book).
    O pixel carrega por padrão; quem clica em Recusar não carrega mais. A escolha fica no navegador (chave "cookies": "sim" ou "nao"),
-   a mesma do e-book, e pode ser mudada a qualquer momento pelo botão "Cookies" no canto da tela.
+   a mesma do e-book. O aviso não abre sozinho: só pelo link "Cookies" que este script põe no rodapé.
    Também põe o bloco do e-book Instrução de Trabalho com IA no fim da página, se ela ainda não tiver link para o e-book.
    Uso: <script src="../assets/consentimento.js" defer></script> antes de </body>. */
 (function () {
@@ -19,8 +19,9 @@
     '#ck-aviso .ck-bts{display:flex;gap:10px;margin-top:14px}' +
     '#ck-aviso button{flex:1;margin:0;height:auto;width:auto;padding:12px 16px;border-radius:999px;border:1px solid #EAEAEA;background:transparent;color:#EAEAEA;font:500 14px/1 Jost,system-ui,sans-serif;letter-spacing:0;text-transform:none;cursor:pointer}' +
     '#ck-aviso button:hover{border-color:#FFF8AF;color:#FFF8AF;background:transparent}' +
-    '#ck-botao{position:fixed;left:14px;bottom:14px;z-index:150;width:auto;height:auto;margin:0;padding:7px 12px;border-radius:999px;border:1px solid rgba(234,234,234,.16);background:rgba(28,28,28,.7);color:rgba(234,234,234,.6);font:500 11px/1 Jost,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}' +
-    '#ck-botao:hover{color:#FFF8AF;border-color:#FFF8AF;background:rgba(28,28,28,.9)}' +
+    '.ck-linha{margin-top:10px}' +
+    '#ck-link{all:unset;cursor:pointer;color:rgba(234,234,234,.5);font:300 12px/1.4 Jost,system-ui,sans-serif;text-decoration:underline}' +
+    '#ck-link:hover{color:#FFF8AF}' +
     '#eb-cta{margin:64px 0 32px;padding:30px 26px 28px;border:1.5px solid #FFF8AF;border-radius:20px;background:linear-gradient(160deg,rgba(255,248,175,.16),rgba(255,248,175,.04));text-align:left}' +
     '#eb-cta .eb-kicker{display:block;font:500 11px/1 Jost,system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#FFF8AF;margin-bottom:12px}' +
     '#eb-cta h2{margin:0 0 10px;font:400 34px/1.05 "Bebas Neue",Jost,system-ui,sans-serif;letter-spacing:.02em;color:#FFF8AF}' +
@@ -46,20 +47,22 @@
     av.id = 'ck-aviso'; av.setAttribute('role', 'dialog'); av.setAttribute('aria-label', 'Aviso de cookies'); av.hidden = true;
     av.innerHTML = '<p>Uso cookies do pixel da Meta só para medir quem visita este material e melhorar os anúncios. Se preferir, é só recusar.</p><div class="ck-bts"><button type="button" id="ck-recusar">Recusar</button><button type="button" id="ck-aceitar">Ok</button></div>';
     var bt = document.createElement('button');
-    bt.id = 'ck-botao'; bt.type = 'button'; bt.textContent = 'Cookies'; bt.setAttribute('aria-label', 'Rever a escolha de cookies');
-    document.body.appendChild(av); document.body.appendChild(bt);
+    bt.id = 'ck-link'; bt.type = 'button'; bt.textContent = 'Cookies: recusar o pixel da Meta'; bt.setAttribute('aria-label', 'Rever a escolha de cookies');
+    var pe = document.querySelector('main footer') || document.querySelector('footer');
+    var linha = document.createElement('div'); linha.className = 'ck-linha'; linha.appendChild(bt);
+    if (pe) pe.appendChild(linha); else document.body.appendChild(linha);
+    document.body.appendChild(av);
     var escolha = null; try { escolha = localStorage.getItem('cookies'); } catch (e) {}
-    function guardar(v) { try { localStorage.setItem('cookies', v); } catch (e) {} av.hidden = true; bt.hidden = false; }
+    function guardar(v) { try { localStorage.setItem('cookies', v); } catch (e) {} av.hidden = true; }
     document.getElementById('ck-aceitar').onclick = function () { guardar('sim'); carregarPixel(); };
     document.getElementById('ck-recusar').onclick = function () {
       var tinha = (function () { try { return localStorage.getItem('cookies') === 'sim'; } catch (e) { return false; } })();
       guardar('nao');
       if (window.fbq) location.reload(); // tira o pixel já carregado nesta página
     };
-    bt.onclick = function () { av.hidden = false; bt.hidden = true; };
+    bt.onclick = function () { av.hidden = false; };
     if (escolha !== 'nao') carregarPixel();
     ebook();
-    if (escolha !== 'sim' && escolha !== 'nao') { av.hidden = false; bt.hidden = true; }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', montar); else montar();
 })();

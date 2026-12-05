@@ -552,7 +552,6 @@ footer a{color:var(--pearl-70)}
   var b=document.getElementById('cookies');
   var escolha=null; try{ escolha=localStorage.getItem('cookies'); }catch(e){}
   function guardar(v){ try{ localStorage.setItem('cookies',v); }catch(e){} b.hidden=true; }
-  if(escolha!=='sim'&&escolha!=='nao') b.hidden=false;
   document.getElementById('cookies-aceitar').addEventListener('click',function(){ guardar('sim'); carregarPixel(); });
   document.getElementById('cookies-recusar').addEventListener('click',function(){ var tinha=escolha==='sim'||!!window.fbq; guardar('nao'); ['_fbp','_fbc'].forEach(function(n){ document.cookie=n+'=; Max-Age=0; path=/'; document.cookie=n+'=; Max-Age=0; path=/; domain='+location.hostname.replace(/^www\./,''); }); escolha='nao'; if(tinha) location.reload(); });
   document.getElementById('abrir-cookies').addEventListener('click',function(){ b.hidden=false; });
