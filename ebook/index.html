@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <!-- Meta Pixel: conjunto de dados "Gui da Silva | Direção Criativa com IA" -->
-<!-- Só carrega depois que a pessoa aceita os cookies (banner #cookies) -->
+<!-- Carrega por padrão; quem clica em Recusar no aviso (#cookies) não carrega mais -->
 <script>
 function carregarPixel(){if(window.fbq)return;
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -27,7 +27,7 @@ fbq('init','810646365137177');
 fbq('track','PageView');
 fbq('track','ViewContent',{content_name:'Instrução de Trabalho com IA',content_type:'product',value:19.90,currency:'BRL'});
 }
-try{ if(localStorage.getItem('cookies')==='sim') carregarPixel(); }catch(e){}
+try{ if(localStorage.getItem('cookies')!=='nao') carregarPixel(); }catch(e){ carregarPixel(); }
 </script>
 <style>
 :root{
@@ -490,7 +490,7 @@ footer a{color:var(--pearl-70)}
 
 <footer>
   <p style="color:var(--pearl-45)">© 2026 Guilherme Carlos da Silva · <a href="https://www.instagram.com/euguicarlos/" target="_blank" rel="noopener">@euguicarlos</a> · <a href="../">Materiais grátis</a></p>
-  <p style="color:var(--pearl-45);margin-top:6px">Pagamento e entrega pela Hotmart. Imagem da capa parcialmente gerada por inteligência artificial a partir de foto real. Com a sua permissão, esta página usa o pixel da Meta para medir os anúncios. <button type="button" class="link-cookies" id="abrir-cookies">Preferências de cookies</button></p>
+  <p style="color:var(--pearl-45);margin-top:6px">Pagamento e entrega pela Hotmart. Imagem da capa parcialmente gerada por inteligência artificial a partir de foto real. Esta página usa o pixel da Meta para medir os anúncios, e você pode recusar quando quiser. <button type="button" class="link-cookies" id="abrir-cookies">Preferências de cookies</button></p>
   <p style="color:var(--pearl-45);margin-top:6px">39.478.991 GUILHERME CARLOS DA SILVA - ME - CNPJ 39.478.991/0001-58</p>
 </footer>
 
@@ -544,8 +544,8 @@ footer a{color:var(--pearl-70)}
 })();
 </script>
 <div class="cookies" id="cookies" role="dialog" aria-label="Aviso de cookies" hidden>
-  <p>Uso cookies do pixel da Meta só para medir os anúncios desta página. Você escolhe se aceita.</p>
-  <div class="bts"><button type="button" id="cookies-recusar">Recusar</button><button type="button" id="cookies-aceitar">Aceitar</button></div>
+  <p>Uso cookies do pixel da Meta só para medir os anúncios desta página. Se preferir, é só recusar.</p>
+  <div class="bts"><button type="button" id="cookies-recusar">Recusar</button><button type="button" id="cookies-aceitar">Ok</button></div>
 </div>
 <script>
 (function(){
