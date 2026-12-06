@@ -3,447 +3,425 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Eu testei · @euguicarlos</title>
-<meta name="description" content="Prompts, roteiros e projetos abertos de cada teste de inteligência artificial publicado no @euguicarlos.">
+<title>Guilherme Carlos · IA, marketing e direção criativa</title>
+<meta name="description" content="Diretor criativo com IA em Curitiba. Eu e meu time colocamos a IA pra trabalhar no seu negócio: conteúdo, vídeo e automação. Ou faça sozinho, a partir de R$ 19,90.">
 <link rel="icon" href="assets/marca/denodo-cream.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Eu testei · @euguicarlos">
-<meta property="og:description" content="Prompts, roteiros e projetos abertos de cada teste de inteligência artificial.">
-<link rel="canonical" href="https://guiair21.github.io/prompts/">
-<meta property="og:url" content="https://guiair21.github.io/prompts/">
-<meta property="og:image" content="https://guiair21.github.io/prompts/assets/og.jpg">
+<meta property="og:title" content="Guilherme Carlos · IA, marketing e direção criativa">
+<meta property="og:description" content="Eu e meu time colocamos a IA pra trabalhar na sua empresa. Ou faça sozinho com os meus guias e kits.">
+<link rel="canonical" href="https://guicarlos.com.br/">
+<meta property="og:url" content="https://guicarlos.com.br/">
+<meta property="og:image" content="https://guicarlos.com.br/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#F2F2F0">
+<link rel="preload" as="image" href="assets/home/gui-corpo.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;800;900&family=Doto:wght@900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#0B0B0B;
-  --coal:#1C1C1C;
-  --olive:#766D2F;
-  --cream:#FFF8AF;
-  --pearl:#EAEAEA;
-  --pearl-70:rgba(234,234,234,.7);
-  --pearl-45:rgba(234,234,234,.45);
-  --pearl-16:rgba(234,234,234,.16);
-  --pearl-08:rgba(234,234,234,.08);
-  --sans:"Jost",ui-sans-serif,system-ui,sans-serif;
-  --serif:"Cormorant Garamond",Georgia,serif;
-  --gut:clamp(20px,3.4vw,56px);
+  --papel:#F2F2F0; --papel-2:#E8E8E5; --tinta:#0B0B0B; --tinta-2:#3A3A3A; --tinta-3:#5F5F5F;
+  --linha:#D2D2CE; --noite:#0B0B0B; --noite-linha:#2A2A2A; --noite-2:#B5B5B5;
+  --acao:#FFC21A; --acao-hover:#FFD24D;
+  --sans:"Inter Tight",ui-sans-serif,system-ui,sans-serif;
+  --gut:clamp(20px,4vw,56px); --max:1360px; --ease:cubic-bezier(.16,1,.3,1);
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
-  background:var(--ink);color:var(--pearl);
-  font-family:var(--sans);font-weight:300;font-size:15px;line-height:1.62;
-  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+body{background:var(--papel);color:var(--tinta);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--acao);color:var(--tinta)}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--tinta);outline-offset:4px;border-radius:6px}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+.caps{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.seta{width:18px;height:18px;flex:none;transition:transform .35s var(--ease)}
+.faixa{background:var(--noite);color:#EDEDED}
+.faixa .wrap{display:flex;justify-content:space-between;align-items:center;min-height:38px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.faixa a{padding:10px 0}
+header{position:sticky;top:0;z-index:50;background:rgba(242,242,240,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--linha)}
+header .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:72px;gap:16px}
+header nav{display:flex;gap:28px}
+header nav a,.ctt a{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:12px 0}
+header nav a:hover,.ctt a:hover{color:var(--tinta-3)}
+.marca{font-weight:600;font-size:20px;letter-spacing:.24em;text-transform:uppercase;text-align:center;line-height:1.1}
+.ctt{justify-self:end}
+.ctt a{display:inline-flex;align-items:center;gap:8px}
+.ico{width:18px;height:18px;flex:none}
+@media(max-width:860px){header .wrap{grid-template-columns:1fr auto}header nav{display:none}.marca{text-align:left;font-size:16px}.faixa .wrap span:last-child{display:none}}
+.hero{position:relative;overflow:hidden}
+.hero .wrap{position:relative;min-height:min(calc(100svh - 110px),820px);padding-top:clamp(26px,4vw,48px);padding-bottom:clamp(28px,4vw,48px);display:grid;grid-template-rows:auto 1fr auto}
+.lema{font-size:clamp(14px,1.3vw,18px);font-weight:500;letter-spacing:.28em;text-transform:uppercase;line-height:1.6;border-left:1px solid var(--tinta);padding-left:18px;max-width:16em;position:relative;z-index:3}
+.nome{position:relative;z-index:1;align-self:center;font-weight:900;text-transform:uppercase;letter-spacing:-.045em;line-height:.82;font-size:clamp(60px,15.6vw,230px);margin:clamp(18px,3vw,40px) 0}
+.nome span{display:block}
+.nome .l2{text-align:right}
+.corpo{position:absolute;z-index:2;left:50%;bottom:0;height:96%;width:auto;max-width:none;transform:translateX(-46%);filter:contrast(1.05)}
+.base{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.portas{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:2px;font-weight:600;font-size:15px;letter-spacing:.04em;transition:background .25s,transform .35s var(--ease),color .25s}
+.btn.acao{background:var(--acao);color:var(--tinta)}
+.btn.acao:hover{background:var(--acao-hover);transform:translateY(-2px)}
+.btn.linha{padding:0 4px;border-bottom:2px solid currentColor;border-radius:0}.hero .btn.linha{background:var(--papel);padding:0 14px}
+.btn:hover .seta{transform:translateX(4px)}
+.areas{border-left:1px solid var(--tinta);padding-left:18px;font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;line-height:1.9;background:rgba(242,242,240,.6)}
+@media(max-width:860px){
+  .hero .wrap{min-height:0;display:flex;flex-direction:column}
+  .lema{order:1}
+  .corpo{order:2;position:relative;left:auto;transform:none;height:auto;width:78%;max-width:78%;margin:18px auto 0}
+  .nome{order:3;font-size:clamp(52px,17vw,120px);margin:-86% 0 0;padding-bottom:58%}
+  .nome .l2{text-align:right}
+  .base{order:4}
+  .areas{display:none}
+  .base{margin-top:-2px}
+  .portas{width:100%}.portas .btn{flex:1 1 100%;justify-content:center}
 }
+.frentes{background:var(--noite);color:#EDEDED}
+.frentes .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.frente{padding:clamp(28px,3.5vw,48px) clamp(18px,2.5vw,36px);border-right:1px solid var(--noite-linha)}
+.frente:first-child{padding-left:0}.frente:last-child{border-right:0}
+.frente h2{font-size:clamp(26px,2.6vw,38px);font-weight:800;text-transform:uppercase;letter-spacing:-.02em;line-height:1}
+.frente p{margin-top:10px;color:var(--noite-2);font-size:15.5px;max-width:30ch}
+.frente a{display:inline-flex;align-items:center;gap:8px;margin-top:14px;min-height:44px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid #EDEDED}
+.frente a:hover{color:var(--acao);border-color:var(--acao)}
+@media(max-width:860px){.frentes .wrap{grid-template-columns:1fr}.frente{padding:28px 0;border-right:0;border-bottom:1px solid var(--noite-linha)}.frente:last-child{border-bottom:0}}
+.prova{border-bottom:1px solid var(--linha)}
+.prova .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.prova .cel{padding:30px 24px;border-right:1px solid var(--linha)}
+.prova .cel:first-child{padding-left:0}.prova .cel:last-child{border-right:0;padding-right:0}
+.num{display:block;font-weight:300;font-size:clamp(40px,4.6vw,64px);letter-spacing:-.04em;line-height:1;margin:8px 0;font-variant-numeric:tabular-nums}
+.prova p,.prova .caps{color:var(--tinta-3)}
+.prova p{font-size:14.5px}
+.print{display:flex;gap:18px;align-items:center}
+.print img{width:84px;height:150px;object-fit:cover;object-position:top;border-radius:10px}
+@media(max-width:900px){.prova .wrap{grid-template-columns:1fr 1fr}.prova .cel{padding:24px 16px}.prova .cel:nth-child(odd){padding-left:0}.prova .cel:nth-child(2){border-right:0}.prova .cel:nth-child(3){border-right:0;grid-column:1/-1}.prova .cel:nth-child(-n+2){border-bottom:1px solid var(--linha)}.prova .print{grid-column:1/-1;padding-left:0}}
+.certs{border-bottom:1px solid var(--linha);padding:clamp(40px,5vw,64px) 0}
+.certs .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px clamp(32px,6vw,96px);align-items:center}
+.certs h2{font-size:clamp(26px,3vw,40px);font-weight:600;letter-spacing:-.03em;line-height:1.05}
+.grupos{display:flex;flex-wrap:wrap;gap:28px 56px;align-items:flex-end}
+.cg-logo{height:20px;width:auto;margin-bottom:14px;filter:brightness(0)}
+.selos{display:flex;gap:10px}
+.selos a{display:block;width:68px;transition:transform .35s var(--ease)}
+.selos img{width:100%;height:auto;filter:grayscale(1);transition:filter .3s}
+.selos a:hover{transform:translateY(-3px)}
+.selos a:hover img,.selos a:focus-visible img{filter:none}
+.cg small{display:block;margin-top:10px;font-size:13px;color:var(--tinta-3)}
+.certs .nota{grid-column:2;font-size:14px;color:var(--tinta-3)}
+@media(max-width:900px){.certs .wrap{grid-template-columns:1fr}.certs .nota{grid-column:1}.selos a{width:56px}}
+.servico{position:relative;background:var(--papel-2);overflow:hidden}
+.servico .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:end;padding-top:clamp(64px,8vw,120px)}
+.servico h2{font-size:clamp(52px,8vw,124px);font-weight:900;text-transform:uppercase;letter-spacing:-.045em;line-height:.86}
+.servico .lead{margin-top:22px;font-size:clamp(17px,1.5vw,20px);color:var(--tinta-2);max-width:40ch}
+.passos{list-style:none;margin-top:36px;counter-reset:p}
+.passos li{display:grid;grid-template-columns:44px 1fr;gap:2px 16px;padding:18px 0;border-top:1px solid var(--linha)}
+.passos li::before{counter-increment:p;content:counter(p,decimal-leading-zero);font-weight:300;color:var(--tinta-3);grid-row:span 2;font-variant-numeric:tabular-nums}
+.passos h3{font-size:21px;font-weight:600;letter-spacing:-.02em}
+.passos p{color:var(--tinta-2);font-size:15.5px;max-width:52ch}
+.time{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.time div{border-top:2px solid var(--tinta);padding-top:10px}
+.time b{display:block;font-size:16px}
+.time span{font-size:13.5px;color:var(--tinta-3)}
+.servico .portas{margin:32px 0 clamp(48px,6vw,96px)}
+.busto{align-self:end;width:100%;height:auto;max-width:620px;justify-self:start;order:-1;filter:grayscale(1) contrast(1.08)}
+@media(max-width:900px){.servico .wrap{grid-template-columns:1fr}.busto{max-width:420px;margin:0 auto -1px;order:0}.time{grid-template-columns:1fr}}
+section.bloco{padding:clamp(64px,8vw,120px) 0;border-bottom:1px solid var(--linha)}
+.tit{font-size:clamp(40px,5.6vw,84px);font-weight:900;text-transform:uppercase;letter-spacing:-.045em;line-height:.9}
+.sub{margin-top:16px;color:var(--tinta-2);max-width:56ch}
+.oferta{margin-top:40px;display:grid;grid-template-columns:auto 1fr auto;gap:clamp(24px,4vw,56px);align-items:center;background:var(--noite);color:#EDEDED;padding:clamp(24px,3.5vw,44px);border-radius:4px}
+.oferta img{width:clamp(110px,12vw,150px);height:clamp(150px,16vw,210px);object-fit:cover;object-position:center 30%;border-radius:4px;transform:rotate(-3deg)}
+.oferta h3{font-size:clamp(26px,3vw,40px);font-weight:700;letter-spacing:-.03em;line-height:1.05}
+.oferta p{margin-top:12px;color:var(--noite-2);max-width:48ch}
+.oferta .add{font-size:14px}
+.preco{text-align:center;min-width:220px}
+.preco .valor{display:block;font-weight:800;font-size:clamp(46px,5vw,66px);letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.preco .btn{margin-top:16px;width:100%;justify-content:center}
+.preco small{display:block;margin-top:10px;color:var(--noite-2);font-size:13px}
+.prateleira{margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.item{display:grid;grid-template-columns:1fr auto;gap:4px 20px;align-items:center;border:1px solid var(--linha);border-radius:4px;padding:22px 24px;background:#fff;transition:border-color .25s,transform .35s var(--ease)}
+.item:hover{border-color:var(--tinta);transform:translateY(-2px)}
+.item h3{font-size:21px;font-weight:600;letter-spacing:-.02em}
+.item p{grid-column:1;color:var(--tinta-3);font-size:14.5px}
+.item .valor{grid-row:1/3;grid-column:2;font-size:28px;font-weight:300;letter-spacing:-.03em;white-space:nowrap}
+@media(max-width:900px){.oferta{grid-template-columns:1fr}.preco{text-align:left;min-width:0}.prateleira{grid-template-columns:1fr}}
+.testes{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,6vw,96px)}
+.lista{list-style:none}
+.lista li{display:grid;grid-template-columns:1fr auto;align-items:center;gap:16px;border-bottom:1px solid var(--linha)}
+.lista li:first-child{border-top:1px solid var(--linha)}
+.lista li>a:first-child{display:block;padding:16px 0;transition:padding .35s var(--ease)}
+.lista li>a:first-child:hover{padding-left:8px}
+.lista b{display:block;font-size:18px;font-weight:600;letter-spacing:-.01em}
+.lista span:not(.tag){font-size:14px;color:var(--tinta-3)}
+.chip,.tag{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:96px;padding:0 14px;border:1px solid var(--tinta);border-radius:2px;font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--tinta)}
+.tag{border-color:var(--linha);color:var(--tinta-3)}
+.chip{transition:background .2s,border-color .2s}
+.chip:hover,.chip.ok{background:var(--acao);border-color:var(--acao)}
+.aviso{margin-top:14px;font-size:15px;font-weight:600;min-height:1.5em}
+@media(max-width:900px){.testes{grid-template-columns:1fr}}
+.fecho{background:var(--noite);color:#EDEDED;padding:clamp(80px,10vw,150px) 0;text-align:center}
+.fecho h2{font-size:clamp(40px,6.6vw,100px);font-weight:900;text-transform:uppercase;letter-spacing:-.045em;line-height:.9}
+.fecho .portas{justify-content:center;margin-top:40px}
+footer{background:var(--noite);color:var(--noite-2);border-top:1px solid var(--noite-linha)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;min-height:72px;font-size:14px}
+footer nav{display:flex;gap:6px 22px;flex-wrap:wrap}
+footer nav a{display:inline-block;padding:12px 0}
+footer a:hover{color:#fff}
+.wpp-fixo{display:none}
+@media(max-width:860px){
+  .wpp-fixo{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:60;justify-content:center;align-items:center;gap:10px;min-height:52px;background:var(--acao);color:var(--tinta);border-radius:2px;font-weight:600;box-shadow:0 10px 28px -8px rgba(0,0,0,.5);transition:transform .35s var(--ease)}
+  .wpp-fixo.longe{transform:translateY(140%)}
+  footer{padding-bottom:84px}
+}
+.js .nome span{opacity:0;transform:translateY(30px)}
+.corpo{transform-origin:50% 100%}
+.js .corpo{opacity:0}
+.js.pronto .corpo{opacity:1;transition:opacity .35s .15s;animation:anda 1s cubic-bezier(.3,.55,.35,1) .15s both,passo .47s ease-in-out .15s 2}
+@keyframes anda{from{translate:-22vw 0}to{translate:0 0}}
+@keyframes passo{0%,100%{rotate:0deg}25%{rotate:-1.6deg}50%{rotate:0deg}75%{rotate:1.6deg}}
+@media(max-width:860px){@keyframes anda{from{translate:-40vw 0}to{translate:0 0}}}
+@media(prefers-reduced-motion:reduce){.js.pronto .corpo{animation:none}}
+.js .lema,.js .base{opacity:0}
+.js.pronto .nome span{opacity:1;transform:none;transition:opacity .8s,transform 1s var(--ease)}
+.js.pronto .nome .l2{transition-delay:.12s}
 
-/* ---------- a peça, fixa atrás da abertura ---------- */
-#stage{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-#cena{
-  position:absolute;right:4vw;top:50%;height:min(78vh,700px);width:auto;
-  transform:translate3d(0,-50%,0);transition:opacity .3s ease,transform .4s cubic-bezier(.16,1,.3,1);
-}
-#cena .peca{position:relative;z-index:1;height:100%;width:auto;display:block;filter:drop-shadow(0 26px 46px rgba(0,0,0,.55))}
-#cena .ring{
-  position:absolute;z-index:0;left:46%;top:34%;width:124%;aspect-ratio:1;
-  transform:translate(-50%,-50%);border-radius:50%;
-  border:6px solid var(--cream);
-  box-shadow:0 0 58px rgba(255,248,175,.40),0 0 150px rgba(255,248,175,.20),inset 0 0 44px rgba(255,248,175,.16);
-  opacity:.9;
-}
-/* depois da abertura a peça recua, para não disputar com os cards */
-body.lendo #cena{opacity:.12;transform:translate3d(10vw,-50%,0) scale(.86)}
-/* tela estreita: a peça desce para baixo do texto da abertura e some na leitura */
-@media(max-width:1100px){#cena{right:-22vw;top:auto;bottom:-14vh;height:40vh;transform:none;opacity:.16}body.lendo #cena{opacity:0;transform:none}}
-@media(prefers-reduced-motion:reduce){#cena{transition:none}}
-#grain{
-  position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.35;mix-blend-mode:overlay;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
-}
-#vig{position:fixed;inset:0;z-index:1;pointer-events:none;
-  background:radial-gradient(ellipse at 74% 45%,transparent 22%,rgba(11,11,11,.7) 66%),
-             linear-gradient(90deg,rgba(11,11,11,.93) 0%,rgba(11,11,11,.78) 38%,transparent 62%)}
+.js.pronto .lema,.js.pronto .base{opacity:1;transition:opacity .8s .55s}
 
-/* ---------- tipografia ---------- */
-.em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--cream)}
-h1,h2,h3{font-weight:500;letter-spacing:-.018em;line-height:1.02}
-h1{font-size:clamp(40px,6.4vw,96px);font-weight:600;overflow-wrap:anywhere}
-h1 .em{display:inline;line-height:1.06}
-h2{font-size:clamp(32px,4.6vw,64px)}
-h3{font-size:clamp(19px,1.9vw,27px);font-weight:500;letter-spacing:-.01em}
-p{max-width:58ch;color:var(--pearl-70)}
+@media(prefers-reduced-motion:reduce){*{transition-duration:.01s!important;transition-delay:0s!important;animation:none!important}}
+/* letreiro de LED atrás da foto */
+.foto-led{position:relative;order:-1;align-self:end;justify-self:start;width:100%;max-width:620px}
+.foto-led .busto{position:relative;z-index:2;max-width:none;width:100%;order:0}
+.led{position:absolute;z-index:1;left:-100vw;right:0;top:20%;height:clamp(54px,6vw,78px);background:#070707;overflow:hidden;display:flex;align-items:center;box-shadow:inset 0 0 0 1px #1d1d1d}
+.led::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,transparent 55%,rgba(7,7,7,.85) 56%) 0 0/5px 5px;pointer-events:none}
+.led-trilho{display:flex;white-space:nowrap;animation:letreiro 38s linear infinite}
+.led-trilho span{font-family:"Doto","Inter Tight",monospace;font-weight:900;font-size:clamp(30px,3.6vw,50px);letter-spacing:.06em;color:#FFC21A;text-shadow:0 0 6px rgba(255,194,26,.75),0 0 18px rgba(255,194,26,.35);padding-right:.6em}
+@keyframes letreiro{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:900px){.foto-led{max-width:420px;margin:0 auto -1px;order:0}.led{left:-50vw;right:-50vw}}
+@media(prefers-reduced-motion:reduce){.led-trilho{animation:none}}/* quem sou eu */
+.quem{border-bottom:1px solid var(--linha);overflow:hidden}
+.quem .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:end;padding-top:clamp(64px,8vw,120px)}
+.quem h2{font-size:clamp(52px,8vw,124px);font-weight:900;text-transform:uppercase;letter-spacing:-.045em;line-height:.86}
+.quem-txt p{margin-top:16px;color:var(--tinta-2);max-width:58ch}
+.quem-txt .quem-lead{margin-top:26px;font-size:clamp(19px,1.7vw,23px);color:var(--tinta);font-weight:500;max-width:40ch}
+.quem-num{list-style:none;display:grid;grid-template-columns:1fr 1.6fr;max-width:620px;gap:16px;margin:36px 0 clamp(48px,6vw,96px)}
+.quem-num li{border-top:2px solid var(--tinta);padding-top:12px}
+.quem-num b{display:block;font-size:clamp(30px,3vw,44px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.quem-num span{display:block;margin-top:6px;font-size:14px;color:var(--tinta-3)}
+.quem-foto{width:100%;max-width:500px;height:auto;justify-self:end;filter:grayscale(1)}
+@media(max-width:900px){.quem .wrap{grid-template-columns:1fr}.quem-num{grid-template-columns:1fr}.quem-foto{max-width:380px;margin:0 auto}}.selos-mini{margin-top:12px;flex-wrap:wrap;gap:6px}.selos-mini a{width:44px}
 
-/* ---------- header ---------- */
-header{
-  position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:95;
-  display:flex;align-items:center;gap:24px;max-width:calc(100vw - 32px);
-  padding:9px 9px 9px 20px;border-radius:999px;
-  background:rgba(28,28,28,.55);border:1px solid var(--pearl-08);
-  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-}
-header .brand{display:flex;align-items:center;gap:9px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:var(--pearl);text-decoration:none}
-header .brand img{width:22px;height:22px;display:block}
-header nav{display:flex;gap:24px}
-header nav a{color:var(--pearl-70);text-decoration:none;font-size:12px;font-weight:400;letter-spacing:.16em;text-transform:uppercase;transition:color .25s;white-space:nowrap}
-header nav a:hover{color:var(--pearl)}
-.btn{
-  display:inline-block;padding:10px 20px;border-radius:999px;
-  border:1px solid var(--pearl-16);color:var(--pearl);text-decoration:none;
-  font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;
-  transition:background .2s,color .2s,border-color .2s;
-}
-.btn:hover{background:var(--cream);color:var(--ink);border-color:var(--cream)}
-.btn.cheio{background:var(--cream);color:var(--ink);border-color:var(--cream);font-weight:600}
-.btn.cheio:hover{background:var(--pearl);border-color:var(--pearl)}
-.acoes{margin-top:40px;display:flex;flex-wrap:wrap;gap:12px}
-.acoes .btn{padding:15px 26px;font-size:13px}
-@media(max-width:640px){header nav{display:none}header{gap:10px;padding-left:14px}header .brand,header .btn{letter-spacing:.08em}header .btn{padding:10px 14px}}
-
-/* ---------- seções ---------- */
-main{position:relative;z-index:10}
-section{position:relative;padding:96px var(--gut) 40px;display:flex;flex-direction:column;justify-content:center}
-.wrap{max-width:1060px;width:100%;min-width:0;margin:0 auto}
-.snum{display:flex;align-items:center;gap:14px;margin-bottom:22px}
-.snum span{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--pearl-45)}
-.lead{margin-top:20px;font-size:17px;line-height:1.65}
-@media(max-width:1100px){section{padding-top:11vh;padding-bottom:5vh}}
-
-/* ---------- 00 abertura ---------- */
-#start{min-height:100svh}
-#start .wrap{max-width:1060px}
-#start h1{margin-top:8px;max-width:none}
-#start .sub{margin-top:26px;max-width:46ch;font-size:17px;line-height:1.65}
-
-/* ---------- 01 materiais ---------- */
-.projs{margin-top:38px;display:grid;grid-template-columns:1fr;gap:16px}
-@media(min-width:720px){.projs{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1040px){.projs{grid-template-columns:repeat(3,1fr)}}
-.proj{
-  position:relative;display:flex;flex-direction:column;overflow:hidden;
-  border:1px solid var(--pearl-08);border-radius:16px;text-decoration:none;color:var(--pearl);
-  /* fundo quase opaco: a peça fica atrás dos cards, não dentro deles */
-  background:linear-gradient(180deg,rgba(30,30,30,.97),rgba(16,16,16,.97));
-  transition:border-color .25s ease,transform .3s cubic-bezier(.16,1,.3,1);
-}
-/* o e-book ocupa duas colunas na grade de três, para a última linha fechar cheia */
-@media(min-width:1040px){
-  .proj.destaque{grid-column:span 2;flex-direction:row}
-  .proj.destaque .cap{flex:1.15;aspect-ratio:auto;min-height:100%}
-  .proj.destaque .corpo{flex:1;justify-content:center;padding:28px}
-  .proj.destaque h3{font-size:32px}
-}
-.proj:hover,.proj:focus-visible{border-color:rgba(234,234,234,.25);transform:translateY(-3px);outline:none}
-.proj:focus-visible{box-shadow:0 0 0 1px rgba(255,248,175,.7)}
-.proj .cap{position:relative;overflow:hidden;aspect-ratio:4/3;background:var(--coal)}
-.proj .cap img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:saturate(.9) contrast(1.04);transition:transform .4s ease-out}
-.proj:hover .cap img{transform:scale(1.04)}
-.proj .cap .veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,11,0) 55%,rgba(11,11,11,.55));transition:background .3s ease-out}
-.proj .tag{
-  position:absolute;right:10px;top:10px;padding:5px 10px;border-radius:999px;
-  border:1px solid var(--pearl-16);background:rgba(11,11,11,.6);
-  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
-  font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--pearl);line-height:1;
-}
-.proj .tag.aberto{color:var(--ink);background:var(--cream);border-color:var(--cream);font-weight:600}
-.proj .corpo{display:flex;flex-direction:column;flex:1;padding:18px 18px 20px}
-.proj .cat{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,248,175,.75)}
-.proj h3{margin-top:8px;font-family:var(--serif);font-style:normal;font-weight:600;font-size:26px;letter-spacing:0;line-height:1.12;color:var(--pearl)}
-.proj p{margin-top:10px;font-size:14px;line-height:1.6;color:var(--pearl-70);max-width:none}
-.proj .abrir{margin-top:auto;padding-top:16px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--pearl);display:flex;align-items:center;gap:8px;transition:gap .2s,color .2s}
-.proj .abrir b{font-weight:600;color:var(--cream)}
-.proj:hover .abrir{gap:14px;color:var(--cream)}
-
-/* ---------- 02 como funciona ---------- */
-.list{margin-top:30px;border-top:1px solid var(--pearl-08);max-width:900px}
-.item{
-  display:grid;grid-template-columns:70px minmax(0,1fr) minmax(0,1.05fr);gap:24px;
-  padding:26px 0;border-bottom:1px solid var(--pearl-08);align-items:start;
-  transition:padding-left .3s cubic-bezier(.16,1,.3,1),background .2s;
-}
-.item:hover{padding-left:14px;background:linear-gradient(90deg,rgba(255,248,175,.045),transparent 62%)}
-.item .n{font-size:12px;letter-spacing:.22em;color:var(--pearl-45);padding-top:7px}
-.item p{font-size:14px;color:var(--pearl-70);max-width:48ch}
-@media(max-width:820px){.item{grid-template-columns:48px 1fr}.item p{grid-column:2}}
-
-/* ---------- 03 contato ---------- */
-#contato .big{color:var(--pearl);font-size:clamp(34px,5.4vw,78px);font-weight:600;letter-spacing:-.02em;line-height:1.04;max-width:18ch}
-.mail{
-  display:inline-flex;align-items:center;gap:12px;margin-top:38px;
-  font-size:clamp(18px,2.2vw,28px);color:var(--cream);text-decoration:none;
-  border-bottom:1px solid rgba(255,248,175,.35);padding-bottom:5px;transition:gap .2s,border-color .2s;
-}
-.mail:hover{gap:20px;border-color:var(--cream)}
-
-/* ---------- rodapé ---------- */
-footer{position:relative;z-index:10;margin-top:4vh;padding:50px var(--gut) 34px;border-top:1px solid var(--pearl-08)}
-.fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:34px;max-width:1060px;margin:0 auto}
-.fgrid h5{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--pearl-45);margin-bottom:16px}
-.fgrid a{display:block;color:var(--pearl-70);text-decoration:none;font-size:14px;padding:5px 0;transition:color .25s,padding-left .25s}
-.fgrid a:hover{color:var(--cream);padding-left:6px}
-.fsig{display:flex;align-items:center;gap:11px;margin-bottom:16px}
-.fsig img{width:34px;height:34px}
-.fsig b{font-size:14px;font-weight:600;letter-spacing:.22em}
-.fbot{margin-top:46px;padding-top:20px;border-top:1px solid var(--pearl-08);max-width:1060px;margin-left:auto;margin-right:auto;
-  display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--pearl-45)}
-@media(max-width:640px){.fgrid{grid-template-columns:1fr}}
-
-/* ---------- revelar ---------- */
-.rv{opacity:0;transform:translateY(16px);transition:opacity .35s ease,transform .35s cubic-bezier(.16,1,.3,1)}
-.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
-footer a .ico{width:16px;height:16px;vertical-align:-3px;margin-right:9px;opacity:.9}
+/* cor: marca-texto amarelo na palavra-chave */
+h2 mark{background:linear-gradient(transparent 58%,var(--acao) 58%,var(--acao) 92%,transparent 92%);color:inherit;padding:0 .04em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.fecho h2 mark{background:none;color:var(--acao)}
+.faixa i{font-style:normal;color:var(--acao)}
+.frente h2::before{content:"";display:block;width:34px;height:4px;background:var(--acao);margin-bottom:14px}
+.frente{display:flex;flex-direction:column;align-items:flex-start}.frente p{flex:1 0 auto}.frente a{margin-top:18px}
+.selos img,.selos-mini img{filter:none}
+.com-ig{display:flex;align-items:center;gap:10px}.ig{display:inline-flex;width:.8em;height:.8em;flex:none;transition:color .2s}.ig svg{width:100%;height:100%}.ig:hover{color:#E1306C}
+/* adapt */
+header nav a{white-space:nowrap}
+@media(max-width:1180px){header nav{gap:18px}header nav a{font-size:12px;letter-spacing:.06em}}
+@media(max-width:860px){.portas .btn{justify-content:center;text-align:center;line-height:1.25;padding:12px 18px}.corpo{width:min(78%,440px);max-width:min(78%,440px)}}.faq details{border-bottom:1px solid var(--linha)}.faq details:first-child{border-top:1px solid var(--linha)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;padding:14px 0;font-size:19px;font-weight:600;letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";font-weight:300;font-size:28px;line-height:1;transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}.faq details p{padding:0 0 18px;color:var(--tinta-2);max-width:62ch}
+.perguntas .tit{font-size:clamp(34px,4.2vw,64px)}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://guicarlos.com.br/#guilherme", "name": "Guilherme Carlos da Silva", "alternateName": "Guilherme Carlos", "url": "https://guicarlos.com.br/", "image": "https://guicarlos.com.br/assets/home/gui-corpo.webp", "jobTitle": "Diretor criativo com IA", "address": {"@type": "PostalAddress", "addressLocality": "Curitiba", "addressRegion": "PR", "addressCountry": "BR"}, "knowsAbout": ["Inteligência artificial", "Agentes de IA", "Automação de processos", "Marketing", "Direção criativa", "Claude", "Produção de vídeo com IA"], "sameAs": ["https://www.instagram.com/euguicarlos/", "https://www.youtube.com/@euguicarlos", "https://www.linkedin.com/in/guilherme-carlos-da-silva-3674082a9/"]}, {"@type": "WebSite", "@id": "https://guicarlos.com.br/#site", "url": "https://guicarlos.com.br/", "name": "Guilherme Carlos", "inLanguage": "pt-BR", "publisher": {"@id": "https://guicarlos.com.br/#guilherme"}}, {"@type": "ProfessionalService", "@id": "https://guicarlos.com.br/#servico", "name": "Guilherme Carlos e time: IA, marketing e direção criativa", "url": "https://guicarlos.com.br/#servico", "founder": {"@id": "https://guicarlos.com.br/#guilherme"}, "address": {"@type": "PostalAddress", "addressLocality": "Curitiba", "addressRegion": "PR", "addressCountry": "BR"}, "areaServed": "BR", "telephone": "+55 41 98525-2021", "description": "Entende o negócio do cliente, monta uma base de conhecimento que fica com a empresa e, a partir dela, faz conteúdo, design, vídeo, tráfego e automação com agentes de IA, com aprovação humana.", "knowsAbout": ["Base de conhecimento", "Conteúdo e vídeo", "Tráfego pago", "Mapeamento de automação", "Automação de processos", "Liderança híbrida entre equipe e agentes de IA", "Governança e rastreabilidade de agentes"]}, {"@type": "ItemList", "@id": "https://guicarlos.com.br/#produtos", "name": "Produtos", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Product", "name": "Instrução de Trabalho com IA (e-book)", "url": "https://guicarlos.com.br/ebook/", "brand": {"@id": "https://guicarlos.com.br/#guilherme"}, "offers": {"@type": "Offer", "price": "19.90", "priceCurrency": "BRL", "availability": "https://schema.org/InStock", "url": "https://guicarlos.com.br/ebook/"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Product", "name": "Kit Social Media com IA", "url": "https://guicarlos.com.br/kit/", "brand": {"@id": "https://guicarlos.com.br/#guilherme"}, "offers": {"@type": "Offer", "price": "47.00", "priceCurrency": "BRL", "availability": "https://schema.org/InStock", "url": "https://guicarlos.com.br/kit/"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Product", "name": "Meu ManyChat com IA", "url": "https://guicarlos.com.br/manychat/", "brand": {"@id": "https://guicarlos.com.br/#guilherme"}, "offers": {"@type": "Offer", "price": "39.90", "priceCurrency": "BRL", "availability": "https://schema.org/InStock", "url": "https://guicarlos.com.br/manychat/"}}}]}, {"@type": "FAQPage", "@id": "https://guicarlos.com.br/#faq", "mainEntity": [{"@type": "Question", "name": "O que o Guilherme Carlos faz?", "acceptedAnswer": {"@type": "Answer", "text": "Guilherme Carlos é diretor criativo com IA em Curitiba. Com o time dele, entende o negócio do cliente, monta uma base de conhecimento que fica com a empresa e, a partir dela, faz conteúdo, design, vídeo, tráfego e automações com agentes de IA, sempre com aprovação humana."}}, {"@type": "Question", "name": "Como começa o trabalho com o time?", "acceptedAnswer": {"@type": "Answer", "text": "Começa com uma conversa no WhatsApp sobre a sua empresa. O primeiro passo do serviço é entender como a empresa vende, para quem e com que voz. Daí saem a direção, a mensagem e o que dá para automatizar."}}, {"@type": "Question", "name": "Atende só em Curitiba?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Em Curitiba o trabalho pode ser presencial, com estúdio. No resto do Brasil, a estratégia e o conteúdo são feitos a distância."}}, {"@type": "Question", "name": "Preciso saber programar para usar os produtos?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O e-book Instrução de Trabalho com IA ensina a montar um agente que faz a tarefa do seu jeito, sem programar, começando no ChatGPT grátis."}}, {"@type": "Question", "name": "Quanto custam os produtos?", "acceptedAnswer": {"@type": "Answer", "text": "O e-book Instrução de Trabalho com IA custa R$ 19,90, o Meu ManyChat com IA custa R$ 39,90 e o Kit Social Media com IA custa R$ 47. Todos são vendidos pela Hotmart, com acesso na hora e garantia de 7 dias."}}, {"@type": "Question", "name": "Como recebo os materiais grátis dos Reels?", "acceptedAnswer": {"@type": "Answer", "text": "Cada Reel do @euguicarlos tem uma palavra. Quem comenta a palavra no Reel recebe o material de graça na DM do Instagram."}}]}]}</script>
 </head>
-<body>
+<body data-sem-ebook>
 
-<div id="stage" aria-hidden="true">
-  <div id="cena">
-    <div class="ring"></div>
-    <img class="peca" src="assets/cavalo-cena.webp" alt="" width="691" height="1292" fetchpriority="high">
-  </div>
-</div>
-<div id="grain"></div>
-<div id="vig"></div>
+<div class="faixa"><div class="wrap"><span>IA <i>×</i> Marketing <i>×</i> Criatividade</span><span><a href="#produtos">Produtos</a> &nbsp;|&nbsp; <a href="#contato">Contato</a></span></div></div>
 
 <header>
-  <a class="brand" href="#start"><img src="assets/marca/denodo-cream.svg" alt="Denodo"> Guilherme Silva</a>
-  <nav>
-    <a href="#materiais">Materiais</a>
-    <a href="#como">Como funciona</a>
-    <a href="#contato">Contato</a>
-  </nav>
-  <a href="https://www.instagram.com/euguicarlos/" class="btn" target="_blank" rel="me">@euguicarlos</a>
+  <div class="wrap">
+    <nav aria-label="Seções"><a href="#quem">Quem sou eu</a><a href="#servico">Serviço</a><a href="#produtos">Produtos</a><a href="#testes">Testes abertos</a></nav>
+    <a class="marca" href="#topo">Guilherme<br>Carlos</a>
+    <div class="ctt"><a href="https://wa.me/5541985252021?text=Oi%2C%20Guilherme%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20minha%20empresa." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.2A8.5 8.5 0 1 1 20.5 11.6Z" stroke-linejoin="round"/></svg>Contato</a></div>
+  </div>
 </header>
 
-<main>
-
-<!-- 00 -->
-<section id="start">
+<main id="topo">
+<section class="hero">
   <div class="wrap">
-    <div class="snum"><span>00</span><span>Prompts · Roteiros · Projetos abertos</span></div>
-    <h1 class="rv">Eu testei<br><span class="em">e conto se deu certo</span></h1>
-    <p class="sub rv">Testo inteligência artificial em conteúdo de verdade. Aqui ficam os materiais de cada teste: o prompt, o roteiro e o projeto aberto, do jeito que eu usei.</p>
-    <div class="acoes rv">
-      <a class="btn cheio" href="#materiais">Ver os materiais</a>
-      <a class="btn" href="ebook/?o=site-topo">E-book · R$ 19,90</a>
-      <a class="btn" href="manychat/?o=site-topo">ManyChat com IA · R$ 39,90</a>
+    <p class="lema">Ideias que movem negócios.</p>
+    <h1 class="nome"><span class="l1">Guilherme</span><span class="l2">Carlos</span></h1>
+    <img class="corpo" src="assets/home/gui-corpo.webp" alt="Guilherme Carlos de corpo inteiro, de terno preto e boné" width="1020" height="1542" fetchpriority="high">
+    <div class="base">
+      <div class="portas">
+        <a class="btn acao" href="https://wa.me/5541985252021?text=Oi%2C%20Guilherme%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20minha%20empresa." target="_blank" rel="noopener">Conversar sobre a minha empresa</a>
+        <a class="btn linha" href="#produtos">Fazer sozinho, a partir de R$&nbsp;19,90 <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <p class="areas">IA<br>Marketing<br>Direção criativa</p>
     </div>
   </div>
 </section>
 
-<!-- 01 -->
-<section id="materiais">
+<section class="frentes" id="frentes" aria-label="Frentes">
   <div class="wrap">
-    <div class="snum rv"><span>01</span><span>Materiais</span></div>
-    <h2 class="rv">O que saiu de <span class="em">cada teste</span></h2>
-    <p class="lead rv">O roteiro base e a skill de imagem são abertos. Os outros chegam na sua DM: comenta a palavra no Reel e o robô manda o link.</p>
+    <div class="frente"><h2>IA</h2><p>Agentes e automações trabalhando na rotina da empresa, com aprovação humana.</p><a href="#servico">Como funciona <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="frente"><h2>Marketing</h2><p>Mensagem, posicionamento e tráfego saindo do que o seu negócio é de verdade.</p><a href="#servico">Como funciona <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="frente"><h2>Criatividade</h2><p>Direção criativa, conteúdo e vídeo que não parecem feitos por IA.</p><a href="#testes">Ver os testes <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
 
-    <div class="projs rv">
+<section class="prova" aria-label="Números">
+  <div class="wrap">
+    <div class="cel"><span class="caps">Instagram</span><span class="num" data-n="13" data-s=" mil">13 mil</span><p>pessoas seguindo os testes</p></div>
+    <div class="cel"><span class="caps">Um Reel</span><span class="num" data-n="327" data-s=" mil">327 mil</span><p>visualizações</p></div>
+    <div class="cel"><span class="caps">Robô de DM</span><span class="num" data-n="24" data-s=" h">24 h</span><p>respondendo sozinho</p></div>
+  </div>
+</section>
 
-      <a class="proj destaque" href="ebook/?o=site">
-        <div class="cap">
-          <img src="img/ebook.jpg" alt="Capa do e-book Instrução de Trabalho com IA" loading="lazy" width="1200" height="900" style="object-position:50% 50%">
-          <span class="veu"></span><span class="tag aberto">E-book · R$ 19,90</span>
-        </div>
-        <div class="corpo">
-          <span class="cat">E-book · Instrução de trabalho</span>
-          <h3>Instrução de Trabalho com IA</h3>
-          <p>O livro e as ferramentas pra transformar a tarefa que mais te come tempo num agente que faz do seu jeito. Sem programar.</p>
-          <span class="abrir">ver o e-book <i>↗</i></span>
-        </div>
-      </a>
+<section class="quem" id="quem">
+  <div class="wrap">
+    <div class="quem-txt">
+      <h2>Quem<br><mark>sou eu.</mark></h2>
+      <p class="quem-lead">Meu nome é Guilherme Carlos da Silva. Fiz marketing à mão por dez anos.</p>
+      <p>Em março de 2026, fui jogar basquete e quebrei o tornozelo em três lugares. Placa, parafusos e seis semanas de pé pra cima.</p>
+      <p>Eu nunca soube lidar com tédio. Então fui estudar, começando pelos cursos da Anthropic, a empresa que faz o Claude. Hoje são mais de 10. Com o que aprendi, montei um sistema de IA que trabalha do meu jeito e levei pra empresa onde trabalho como projeto meu.</p>
+      <ul class="quem-num">
+        <li><b class="com-ig"><a class="ig" href="https://www.instagram.com/euguicarlos/" target="_blank" rel="noopener" aria-label="Instagram @euguicarlos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a>+13 mil</b><span>seguidores no @euguicarlos, produzido por esse sistema</span></li>
+        <li class="li-certs"><b>+10 certificações</b><span>Certificado por quem faz a IA, como a Anthropic e o Google Cloud. Toca num selo pra conferir.</span><div class="selos selos-mini"><a href="https://academy.claude.com/verify/4500afbe7bee60782b4af74912265952" target="_blank" rel="noopener" title="Conferir: AI Fluency for creative work"><img src="ebook/img/dist-fluencia-criativos.webp" alt="Distintivo da Claude Academy: AI Fluency for creative work" width="400" height="402" loading="lazy"></a><a href="https://academy.claude.com/verify/28976c8b49c6a9bedb74dcf31663133d" target="_blank" rel="noopener" title="Conferir: Introduction to agent skills"><img src="ebook/img/dist-habilidades-agente.webp" alt="Distintivo da Claude Academy: Introduction to agent skills" width="400" height="402" loading="lazy"></a><a href="https://academy.claude.com/verify/0ade14f53b6919f5607d3a4a32343219" target="_blank" rel="noopener" title="Conferir: Claude Code in action"><img src="ebook/img/dist-claude-code.webp" alt="Distintivo da Claude Academy: Claude Code in action" width="400" height="402" loading="lazy"></a><a href="https://academy.claude.com/verify/863b73932ee7ac37a46458e4b240ee98" target="_blank" rel="noopener" title="Conferir: Introduction to Claude Cowork"><img src="ebook/img/dist-cowork.webp" alt="Distintivo da Claude Academy: Introduction to Claude Cowork" width="400" height="402" loading="lazy"></a><a href="https://academy.claude.com/verify/d6c6efe99e0c48b9c05f8fa69d6253f9" target="_blank" rel="noopener" title="Conferir: Claude Code 101"><img src="ebook/img/dist-claude-code-101.webp" alt="Distintivo da Claude Academy: Claude Code 101" width="400" height="402" loading="lazy"></a><a href="https://www.skills.google/public_profiles/99aa00c3-e837-40bc-ba0f-0c974942ffef/badges/26279034" target="_blank" rel="noopener" title="Conferir: MLOps for Generative AI"><img src="ebook/img/dist-google-mlops.webp" alt="Selo do Google Cloud: Machine Learning Operations (MLOps) for Generative AI" width="400" height="363" loading="lazy"></a></div></li>
+      </ul>
+    </div>
+    <img class="quem-foto" src="assets/home/gui-banco.webp" alt="Guilherme Carlos sentado num banco alto, de boné e óculos" width="1000" height="1326" loading="lazy">
+  </div>
+</section>
+<section class="servico" id="servico">
+  <div class="wrap">
+    <div>
+      <h2>Faço<br><mark>por você.</mark></h2>
+      <p class="lead">Eu e meu time entramos no seu negócio antes de produzir qualquer coisa. O que a gente aprende vira uma base de conhecimento que fica com você.</p>
+      <ol class="passos">
+        <li><h3>Entender o negócio</h3><p>Como a empresa vende, pra quem e com que voz. Daí sai a direção e a mensagem.</p></li>
+        <li><h3>Fazer aparecer</h3><p>Conteúdo, design, vídeo e tráfego feitos a partir dessa base. Você deixa de postar genérico.</p></li>
+        <li><h3>Colocar a IA pra trabalhar</h3><p>A gente mapeia o que dá pra automatizar e liga os agentes. Você para de fazer na mão o que se repete, e nada sai sem a sua aprovação.</p></li>
+      </ol>
+      <div class="time">
+        <div><b>Guilherme Carlos</b><span>Direção, base de conhecimento e IA</span></div>
+        <div><b>Alexandre Lemos</b><span>Posicionamento de imagem e estúdio</span></div>
+        <div><b>Brayan Santos</b><span>Captação e edição de vídeo</span></div>
+      </div>
+      <div class="portas"><a class="btn acao" href="https://wa.me/5541985252021?text=Oi%2C%20Guilherme%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20minha%20empresa." target="_blank" rel="noopener">Conversar sobre a minha empresa</a></div>
+    </div>
+    <div class="foto-led"><div class="led" aria-hidden="true"><div class="led-trilho"><span>IA × MARKETING × CRIATIVIDADE × FAÇO POR VOCÊ × IA × MARKETING × CRIATIVIDADE × FAÇO POR VOCÊ × IA × MARKETING × CRIATIVIDADE × FAÇO POR VOCÊ × </span><span>IA × MARKETING × CRIATIVIDADE × FAÇO POR VOCÊ × IA × MARKETING × CRIATIVIDADE × FAÇO POR VOCÊ × IA × MARKETING × CRIATIVIDADE × FAÇO POR VOCÊ × </span></div></div><img class="busto" src="assets/home/gui-fone.webp" alt="Guilherme Carlos de fone e óculos, olhando pro lado" width="1240" height="1177" loading="lazy"></div>
+  </div>
+</section>
 
-      <a class="proj" href="manychat/?o=site">
-        <div class="cap">
-          <img src="manychat/img/dm-chegando.jpg" alt="DM automática do Instagram chegando no celular" loading="lazy" width="540" height="960" style="object-position:50% 30%">
-          <span class="veu"></span><span class="tag aberto">Manual · R$ 39,90</span>
-        </div>
-        <div class="corpo">
-          <span class="cat">Manual + prompts · Instagram</span>
-          <h3>Meu ManyChat com IA</h3>
-          <p>Comentou a palavra, recebeu a DM. Monte a sua com o Claude Code, sem mensalidade e com a chave da conta no cofre.</p>
-          <span class="abrir">ver o manual <i>↗</i></span>
-        </div>
-      </a>
-
-      <a class="proj" href="https://www.instagram.com/reel/DgYNKwBzjKa/" target="_blank">
-        <div class="cap">
-          <img src="img/motion.jpg" alt="Capa do Reel do comercial não oficial do PicPay feito com IA" loading="lazy" width="720" height="900">
-          <span class="veu"></span><span class="tag">DM · MOTION</span>
-        </div>
-        <div class="corpo">
-          <span class="cat">Motion · IA</span>
-          <h3>Comercial do PicPay feito com IA</h3>
-          <p>Comercial não oficial, de portfólio: as ferramentas, os prompts e o antes e depois das 14 versões.</p>
-          <span class="abrir">comenta <b>MOTION</b> no Reel <i>↗</i></span>
-        </div>
-      </a>
-
-      <a class="proj" href="https://www.instagram.com/reel/DgWWtoCMr5N/" target="_blank">
-        <div class="cap">
-          <img src="img/conectores.jpg" alt="Capa do Reel os 5 conectores do meu Claude" loading="lazy" width="720" height="900">
-          <span class="veu"></span><span class="tag">DM · CONECTOR</span>
-        </div>
-        <div class="corpo">
-          <span class="cat">Conectores · Claude</span>
-          <h3>Os 5 conectores do meu Claude</h3>
-          <p>Canva, Notion, HeyGen, Windsor.ai e Google Drive: o Claude mexendo direto nos seus programas, com o passo a passo pra ligar cada um.</p>
-          <span class="abrir">comenta <b>CONECTOR</b> no Reel <i>↗</i></span>
-        </div>
-      </a>
-
-      <a class="proj" href="https://www.instagram.com/reel/DgWTI9IRGmF/" target="_blank">
-        <div class="cap">
-          <img src="img/plugins.jpg" alt="Capa do Reel 4 plugins grátis pro Claude Code" loading="lazy" width="720" height="900">
-          <span class="veu"></span><span class="tag">DM · PLUGINS</span>
-        </div>
-        <div class="corpo">
-          <span class="cat">Plugins · Claude Code</span>
-          <h3>4 plugins grátis pro Claude Code</h3>
-          <p>HyperFrames, Postiz, Open Design e Paperclip: vídeo, agenda do Instagram, design e gestão dos seus agentes, com o pedido pronto pra instalar.</p>
-          <span class="abrir">comenta <b>PLUGINS</b> no Reel <i>↗</i></span>
-        </div>
-      </a>
-
-      <a class="proj" href="https://www.instagram.com/reel/DgQjvisSxgr/" target="_blank">
-        <div class="cap">
-          <img src="img/desmonte.jpg" alt="Capa do Reel Desmontei o vídeo dele, com um relógio desmontado" loading="lazy" width="720" height="900">
-          <span class="veu"></span><span class="tag">DM · DESMONTE</span>
-        </div>
-        <div class="corpo">
-          <span class="cat">Skill · Claude Code</span>
-          <h3>Desmontar um Reel plano a plano</h3>
-          <p>Cola o link e a ferramenta devolve a fala com tempo, um quadro de cada corte e o caminho pra refazer do seu jeito. Roda no seu computador.</p>
-          <span class="abrir">comenta <b>DESMONTE</b> no Reel <i>↗</i></span>
-        </div>
-      </a>
-
-      <a class="proj" href="estrutura/roteiro-base.pdf" target="_blank">
-        <div class="cap">
-          <img src="img/estrutura.jpg" alt="Capa do Reel estrutura" loading="lazy" width="720" height="900">
-          <span class="veu"></span><span class="tag aberto">Aberto</span>
-        </div>
-        <div class="corpo">
-          <span class="cat">Roteiro · PDF</span>
-          <h3>Roteiro base</h3>
-          <p>As 3 perguntas que eu respondo antes de abrir qualquer ferramenta, pro vídeo feito com inteligência artificial não sair igual ao de todo mundo.</p>
-          <span class="abrir">baixar o PDF <i>↗</i></span>
-        </div>
-      </a>
-
-      <a class="proj" href="https://www.instagram.com/reel/DfFSwOZkhNx/" target="_blank">
-        <div class="cap">
-          <img src="img/testei.jpg" alt="Capa do Reel dos 5 truques de retenção" loading="lazy" width="720" height="900">
-          <span class="veu"></span><span class="tag">DM · TESTEI</span>
-        </div>
-        <div class="corpo">
-          <span class="cat">Retenção · Reel</span>
-          <h3>Os 5 truques pra segurar até o fim</h3>
-          <p>Um vídeo que usa cinco truques de retenção e mostra cada um logo depois de usar. O quinto está escondido no primeiro segundo.</p>
-          <span class="abrir">ache a palavra e comenta no Reel <i>↗</i></span>
-        </div>
-      </a>
-
-      <a class="proj" href="https://www.instagram.com/reel/DfFRBaWCfdB/" target="_blank">
-        <div class="cap">
-          <img src="img/codigo.jpg" alt="Capa do Reel do vídeo montado por código" loading="lazy" width="720" height="900">
-          <span class="veu"></span><span class="tag">DM · CÓDIGO</span>
-        </div>
-        <div class="corpo">
-          <span class="cat">Passo a passo · After Effects</span>
-          <h3>Vídeo montado por código</h3>
-          <p>Sou editor e na mão levaria dias. Com inteligência artificial levou 9 horas e R$ 7,70. As ferramentas e a ordem estão aqui.</p>
-          <span class="abrir">comenta <b>CÓDIGO</b> no Reel <i>↗</i></span>
-        </div>
-      </a>
-
-      <a class="proj" href="imagem/">
-        <div class="cap">
-          <img src="img/gerar-imagem.jpg" alt="Capa do Reel da skill de gerar imagem" loading="lazy" width="720" height="900">
-          <span class="veu"></span><span class="tag aberto">Aberto</span>
-        </div>
-        <div class="corpo">
-          <span class="cat">Skill · Claude Code + Codex</span>
-          <h3>Gerar imagem</h3>
-          <p>O Claude Code não gera imagem. O Codex gera. A skill que faz um pedir pro outro e salvar o arquivo na pasta certa.</p>
-          <span class="abrir">baixar a skill <i>↗</i></span>
-        </div>
-      </a>
-
+<section class="bloco" id="produtos">
+  <div class="wrap">
+    <h2 class="tit">Faça <mark>sozinho.</mark></h2>
+    <p class="sub">O que eu uso no meu trabalho, explicado pra você aplicar no seu. Pagamento pela Hotmart, acesso na hora e garantia de 7 dias em todos.</p>
+    <div class="oferta">
+      <img src="assets/home/capa-ebook.webp" alt="Capa do e-book Instrução de Trabalho com IA" width="360" height="509" loading="lazy">
+      <div>
+        <h3>Pare de explicar tudo de novo pra IA.</h3>
+        <p>E-book Instrução de Trabalho com IA: escreva a sua tarefa uma vez e monte um agente que faz do seu jeito. Sem programar, começando no ChatGPT grátis.</p>
+        <p class="add">No checkout dá pra levar junto as 10 Instruções de Trabalho prontas pro ChatGPT por R$&nbsp;13,99. É opcional.</p>
+      </div>
+      <div class="preco"><span class="valor">R$&nbsp;19,90</span><a class="btn acao" href="ebook/?o=home">Quero o e-book</a><small>Garantia de 7 dias</small></div>
+    </div>
+    <div class="prateleira">
+      <a class="item" href="kit/?o=home"><h3>Kit Social Media com IA</h3><p>15 skills em português pro Claude Code · garantia de 7 dias</p><span class="valor">R$&nbsp;47</span></a>
+      <a class="item" href="manychat/?o=home"><h3>Meu ManyChat com IA</h3><p>A sua DM automática com o Claude Code, sem mensalidade · garantia de 7 dias</p><span class="valor">R$&nbsp;39,90</span></a>
     </div>
   </div>
 </section>
 
-<!-- 02 -->
-<section id="como">
-  <div class="wrap">
-    <div class="snum rv"><span>02</span><span>Como funciona</span></div>
-    <h2 class="rv">Três passos e o link <span class="em">chega</span></h2>
-    <p class="lead rv">Cada Reel tem uma palavra. É assim que o material certo chega pra pessoa certa, sem formulário e sem e-mail.</p>
+<section class="bloco" id="testes">
+  <div class="wrap testes">
+    <div>
+      <h2 class="tit">Testes <mark>abertos.</mark></h2>
+      <p class="sub">Cada Reel tem uma palavra. Toca na palavra: ela é copiada e o Reel abre. Cola no comentário e o robô manda o material de graça na sua DM.</p>
+      <p class="aviso" id="aviso" role="status" aria-live="polite"></p>
+    </div>
+    <ul class="lista">
+      <li><a href="https://www.instagram.com/reel/DglYZIxhfu5/" target="_blank" rel="noopener"><b>A rotina do Muse no WhatsApp</b><span>Ele lê tudo e só me chama quando é urgente</span></a><a class="chip" href="https://www.instagram.com/reel/DglYZIxhfu5/" target="_blank" rel="noopener" data-w="ZAP" aria-label="Copiar a palavra ZAP e abrir o Reel">ZAP</a></li>
+      <li><a href="https://www.instagram.com/reel/DglCkPBT__J/" target="_blank" rel="noopener"><b>O pedido que eu usei no Muse</b><span>A IA lendo os comentários do meu Reel mais visto</span></a><a class="chip" href="https://www.instagram.com/reel/DglCkPBT__J/" target="_blank" rel="noopener" data-w="MUSE" aria-label="Copiar a palavra MUSE e abrir o Reel">MUSE</a></li>
+      <li><a href="https://www.instagram.com/reel/DgYNKwBzjKa/" target="_blank" rel="noopener"><b>Comercial do PicPay feito com IA</b><span>Ferramentas, prompts e o antes e depois de 14 versões</span></a><a class="chip" href="https://www.instagram.com/reel/DgYNKwBzjKa/" target="_blank" rel="noopener" data-w="MOTION" aria-label="Copiar a palavra MOTION e abrir o Reel">MOTION</a></li>
+      <li><a href="https://www.instagram.com/reel/DgWWtoCMr5N/" target="_blank" rel="noopener"><b>Os 5 conectores do meu Claude</b><span>Canva, Notion, HeyGen, Windsor.ai e Google Drive</span></a><a class="chip" href="https://www.instagram.com/reel/DgWWtoCMr5N/" target="_blank" rel="noopener" data-w="CONECTOR" aria-label="Copiar a palavra CONECTOR e abrir o Reel">CONECTOR</a></li>
+      <li><a href="https://www.instagram.com/reel/DgWTI9IRGmF/" target="_blank" rel="noopener"><b>4 plugins grátis pro Claude Code</b><span>Vídeo, agenda do Instagram, design e gestão de agentes</span></a><a class="chip" href="https://www.instagram.com/reel/DgWTI9IRGmF/" target="_blank" rel="noopener" data-w="PLUGINS" aria-label="Copiar a palavra PLUGINS e abrir o Reel">PLUGINS</a></li>
+      <li><a href="https://www.instagram.com/reel/DgQjvisSxgr/" target="_blank" rel="noopener"><b>Desmontar um Reel plano a plano</b><span>Fala com tempo, quadro de cada corte e o caminho pra refazer</span></a><a class="chip" href="https://www.instagram.com/reel/DgQjvisSxgr/" target="_blank" rel="noopener" data-w="DESMONTE" aria-label="Copiar a palavra DESMONTE e abrir o Reel">DESMONTE</a></li>
+      <li><a href="https://www.instagram.com/reel/DfFRBaWCfdB/" target="_blank" rel="noopener"><b>Vídeo montado por código</b><span>9 horas e R$ 7,70 no lugar de dias de edição</span></a><a class="chip" href="https://www.instagram.com/reel/DfFRBaWCfdB/" target="_blank" rel="noopener" data-w="CÓDIGO" aria-label="Copiar a palavra CÓDIGO e abrir o Reel">CÓDIGO</a></li>
+      <li><a href="https://www.instagram.com/reel/DfFSwOZkhNx/" target="_blank" rel="noopener"><b>Os 5 truques pra segurar até o fim</b><span>O quinto está escondido no primeiro segundo</span></a><a class="chip" href="https://www.instagram.com/reel/DfFSwOZkhNx/" target="_blank" rel="noopener" data-w="TESTEI" aria-label="Copiar a palavra TESTEI e abrir o Reel">TESTEI</a></li>
+      <li><a href="estrutura/roteiro-base.pdf"><b>Roteiro base</b><span>As 3 perguntas antes de abrir qualquer ferramenta</span></a><span class="tag">PDF</span></li>
+      <li><a href="imagem/"><b>Skill de gerar imagem</b><span>O Claude Code pedindo pro Codex e salvando na pasta certa</span></a><span class="tag">ABERTO</span></li>
+    </ul>
+  </div>
+</section>
 
-    <div class="list rv">
-      <div class="item"><div class="n">01</div><h3>Comenta a palavra</h3><p>No Reel ou no post do teste. Só a palavra, do jeito que está no card acima.</p></div>
-      <div class="item"><div class="n">02</div><h3>Abre a DM</h3><p>Em segundos chega uma mensagem minha com um botão. Toca nele.</p></div>
-      <div class="item"><div class="n">03</div><h3>Segue e recebe</h3><p>O link só sai pra quem segue o perfil. É o combinado: o material é de graça, e o próximo teste você vê primeiro.</p></div>
+<section class="bloco perguntas" id="perguntas">
+  <div class="wrap testes">
+    <div><h2 class="tit">Perguntas <mark>frequentes.</mark></h2></div>
+    <div class="faq">
+      <details><summary>O que o Guilherme Carlos faz?</summary><p>Guilherme Carlos é diretor criativo com IA em Curitiba. Com o time dele, entende o negócio do cliente, monta uma base de conhecimento que fica com a empresa e, a partir dela, faz conteúdo, design, vídeo, tráfego e automações com agentes de IA, sempre com aprovação humana.</p></details>
+      <details><summary>Como começa o trabalho com o time?</summary><p>Começa com uma conversa no WhatsApp sobre a sua empresa. O primeiro passo do serviço é entender como a empresa vende, para quem e com que voz. Daí saem a direção, a mensagem e o que dá para automatizar.</p></details>
+      <details><summary>Atende só em Curitiba?</summary><p>Não. Em Curitiba o trabalho pode ser presencial, com estúdio. No resto do Brasil, a estratégia e o conteúdo são feitos a distância.</p></details>
+      <details><summary>Preciso saber programar para usar os produtos?</summary><p>Não. O e-book Instrução de Trabalho com IA ensina a montar um agente que faz a tarefa do seu jeito, sem programar, começando no ChatGPT grátis.</p></details>
+      <details><summary>Quanto custam os produtos?</summary><p>O e-book Instrução de Trabalho com IA custa R$ 19,90, o Meu ManyChat com IA custa R$ 39,90 e o Kit Social Media com IA custa R$ 47. Todos são vendidos pela Hotmart, com acesso na hora e garantia de 7 dias.</p></details>
+      <details><summary>Como recebo os materiais grátis dos Reels?</summary><p>Cada Reel do @euguicarlos tem uma palavra. Quem comenta a palavra no Reel recebe o material de graça na DM do Instagram.</p></details>
     </div>
   </div>
 </section>
 
-<!-- 03 -->
-<section id="contato">
+<section class="fecho" id="contato">
   <div class="wrap">
-    <div class="snum rv"><span>03</span><span>Contato</span></div>
-    <img class="rv" src="img/retrato.jpg" alt="Guilherme Silva" width="640" height="800" loading="lazy" style="display:block;width:min(320px,70vw);height:auto;border-radius:18px;border:1px solid rgba(234,234,234,.08);margin:0 0 28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)">
-    <p class="big rv">Testo inteligência artificial em conteúdo de verdade e conto <span class="em">se deu certo</span>.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:18px 32px;align-items:flex-start">
-    <a href="https://wa.me/5541985252021?text=Oi%2C%20Guilherme%21%20Vim%20pelo%20site." class="mail rv" target="_blank" rel="noopener">falar no WhatsApp ↗</a>
-    <a href="https://www.instagram.com/euguicarlos/" class="mail rv" rel="me" target="_blank">acompanhar no Instagram ↗</a>
-    <a href="https://www.youtube.com/@euguicarlos" class="mail rv" rel="me" target="_blank">ver no YouTube ↗</a>
-    <a href="https://www.linkedin.com/in/guilherme-carlos-da-silva-3674082a9/" class="mail rv" rel="me" target="_blank">conectar no LinkedIn ↗</a>
+    <h2>Bora colocar <mark>a IA</mark><br>pra trabalhar aí?</h2>
+    <div class="portas">
+      <a class="btn acao" href="https://wa.me/5541985252021?text=Oi%2C%20Guilherme%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20minha%20empresa." target="_blank" rel="noopener">Conversar sobre a minha empresa</a>
+      <a class="btn linha" href="#produtos">Prefiro fazer sozinho</a>
     </div>
   </div>
 </section>
-
 </main>
 
 <footer>
-  <div class="fgrid">
-    <div>
-      <div class="fsig"><img src="assets/marca/denodo-cream.svg" alt="Denodo"><b>GUILHERME SILVA</b></div>
-    </div>
-    <div>
-      <h5>Nesta página</h5>
-      <a href="#materiais">Materiais</a>
-      <a href="#como">Como funciona</a>
-      <a href="estrutura/roteiro-base.pdf" target="_blank">Roteiro base (PDF)</a>
-    </div>
-    <div>
-      <h5>Onde eu estou</h5>
-      <a href="https://www.instagram.com/euguicarlos/" rel="me" target="_blank"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg>Instagram</a>
-      <a href="https://wa.me/5541985252021" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.2-3.6A8 8 0 1 1 8 19.1z"/><path d="M9.2 8.6c.2-.4.5-.4.8-.4h.4c.2 0 .4 0 .5.4l.6 1.4c.1.2 0 .5-.1.6l-.5.6c.6 1.1 1.5 2 2.6 2.6l.6-.5c.2-.1.4-.2.6-.1l1.4.6c.3.1.4.3.4.5v.4c0 .3 0 .6-.4.8-.6.4-1.5.5-2.3.2-2.2-.8-3.9-2.5-4.7-4.7-.3-.8-.2-1.7.1-2.4z" fill="currentColor" stroke="none"/></svg>WhatsApp</a>
-      <a href="https://www.youtube.com/@euguicarlos" rel="me" target="_blank"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.2 9.3l4.5 2.7-4.5 2.7z" fill="currentColor" stroke="none"/></svg>YouTube</a>
-      <a href="https://www.linkedin.com/in/guilherme-carlos-da-silva-3674082a9/" rel="me" target="_blank"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5v6M8 7.6v.1M11.5 16.5v-6M11.5 13c0-1.7 1-2.6 2.3-2.6s2.2.8 2.2 2.6v3.5"/></svg>LinkedIn</a>
-      <a href="https://github.com/Guiair21" rel="me" target="_blank"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.4a3 3 0 0 0-.8-2.2c2.7-.3 5.5-1.3 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.3 1.3a11.3 11.3 0 0 0-6 0C6.6 2.7 5.6 3 5.6 3a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.4c0 4.6 2.8 5.7 5.5 6a3 3 0 0 0-.8 2.2V21"/></svg>GitHub</a>
-    </div>
-  </div>
-  <div class="fbot">
-    <span>© 2026 Guilherme Silva · Denodo</span>
-    <span>Imagens das capas parcialmente geradas por inteligência artificial</span>
+  <div class="wrap">
+    <span>Guilherme Carlos · @euguicarlos · Curitiba</span>
+    <nav aria-label="Redes">
+      <a href="https://www.instagram.com/euguicarlos/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.youtube.com/@euguicarlos" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.linkedin.com/in/guilherme-carlos-da-silva-3674082a9/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://wa.me/5541985252021" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
   </div>
 </footer>
 
+<a class="wpp-fixo" id="wppFixo" href="https://wa.me/5541985252021?text=Oi%2C%20Guilherme%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20minha%20empresa." target="_blank" rel="noopener">Conversar sobre a minha empresa</a>
+
 <script>
-if('scrollRestoration' in history) history.scrollRestoration='manual';
-const io=new IntersectionObserver(es=>{
-  es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-},{threshold:0,rootMargin:'0px 0px -8% 0px'});
-document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%5)*40+'ms';io.observe(el)});
-/* a peça recua quando a leitura sai da abertura */
-const start=document.getElementById('start');
-/* recua assim que a abertura começa a sair, antes de os cards subirem */
-new IntersectionObserver(es=>{ es.forEach(e=>document.body.classList.toggle('lendo',e.intersectionRatio<.85)); },{threshold:[0,.85,1]}).observe(start);
+(function(){
+  var d=document.documentElement, calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  d.classList.add('js');
+  requestAnimationFrame(function(){requestAnimationFrame(function(){d.classList.add('pronto')})});
+  setTimeout(function(){d.classList.add('pronto')},1200);
+  if('IntersectionObserver' in window && !calmo){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(!e.isIntersecting)return; io.unobserve(e.target);
+      var el=e.target,alvo=+el.dataset.n,suf=el.dataset.s,t0=performance.now();
+      (function passo(t){var k=Math.min(1,(t-t0)/1100);el.textContent=Math.round(alvo*(1-Math.pow(1-k,4)))+suf;if(k<1)requestAnimationFrame(passo)})(t0);
+    })},{threshold:.6});
+    document.querySelectorAll('.num[data-n]').forEach(function(n){io.observe(n)});
+  }
+  var aviso=document.getElementById('aviso');
+  document.querySelectorAll('a.chip').forEach(function(a){
+    a.addEventListener('click',function(){
+      var w=a.dataset.w;
+      var ok=function(){a.classList.add('ok');a.textContent='Copiado';aviso.textContent='Palavra '+w+' copiada. Cola no comentário do Reel.';setTimeout(function(){a.classList.remove('ok');a.textContent=w},2500)};
+      var falhou=function(){aviso.textContent='Não deu pra copiar. Comenta '+w+' no Reel.'};
+      try{
+        if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(w).then(ok,falhou)}
+        else{var t=document.createElement('textarea');t.value=w;document.body.appendChild(t);t.select();var r=document.execCommand('copy');t.remove();r?ok():falhou()}
+      }catch(e){falhou()}
+    });
+  });
+  var fixo=document.getElementById('wppFixo');
+  if(fixo&&'IntersectionObserver' in window){
+    var vis=new Set(), ob=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});fixo.classList.toggle('longe',vis.size>0)});
+    document.querySelectorAll('.hero .btn.acao,.servico .btn.acao,.oferta .btn.acao,.fecho').forEach(function(x){ob.observe(x)});
+  }
+})();
 </script>
+<script src="assets/consentimento.js?v=2" defer></script>
 </body>
 </html>

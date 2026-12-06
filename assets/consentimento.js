@@ -29,6 +29,7 @@
     '#eb-cta .eb-bt{display:block;margin-top:18px;padding:15px 20px;border-radius:999px;background:#FFF8AF;color:#0B0B0B;text-align:center;text-decoration:none;font:600 12px/1 Jost,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase}' +
     '#eb-cta .eb-bt:hover{background:#EAEAEA}';
   function ebook() {
+    if (document.body.hasAttribute('data-sem-ebook')) return;
     if (document.querySelector('a[href*="guicarlos.com.br/ebook"]')) return;
     var alvo = document.querySelector('main') || document.body;
     var pe = alvo.querySelector('footer');
