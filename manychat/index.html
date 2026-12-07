@@ -23,6 +23,18 @@
 <!-- Meta Pixel: conjunto de dados "Gui da Silva | Direção Criativa com IA" -->
 <!-- Carrega por padrão; quem clica em Recusar no aviso (#cookies) não carrega mais -->
 <script>
+/* API de Conversões (CAPI): cada evento do pixel vai também pelo servidor, com o mesmo id, para a Meta juntar os dois em um só. */
+var GC_CAPI_URL='https://uecjijqvlgutumivwbfz.supabase.co/functions/v1/capi-site';
+var gcFila=[],gcRelogio=0;
+function gcCookie(n){try{var m=document.cookie.match(new RegExp('(?:^|; )'+n+'=([^;]*)'));return m?decodeURIComponent(m[1]):'';}catch(e){return '';}}
+/* fbc: o cookie _fbc; sem ele, monta do fbclid da URL no formato da doc da Meta (fb.1.<hora em ms em que o fbclid foi visto>.<fbclid>) */
+function gcFbc(){var c=gcCookie('_fbc');if(c)return c;try{var f=new URLSearchParams(location.search).get('fbclid');if(!f||f.length>500)return '';var g=null;try{g=JSON.parse(localStorage.getItem('gc_fbc')||'null');}catch(e){}if(!g||g.f!==f){g={f:f,t:Date.now()};try{localStorage.setItem('gc_fbc',JSON.stringify(g));}catch(e){}}return 'fb.1.'+g.t+'.'+f;}catch(e){return '';}}
+function gcManda(p){try{p.fbp=gcCookie('_fbp');p.fbc=gcFbc();var s=JSON.stringify(p);if(!(navigator.sendBeacon&&navigator.sendBeacon(GC_CAPI_URL,s))&&window.fetch)fetch(GC_CAPI_URL,{method:'POST',body:s,keepalive:true,mode:'cors',credentials:'omit',headers:{'Content-Type':'text/plain'}}).catch(function(){});}catch(e){}}
+function gcSolta(){if(gcRelogio){clearInterval(gcRelogio);gcRelogio=0;}var f=gcFila;gcFila=[];for(var i=0;i<f.length;i++)gcManda(f[i]);}
+/* jaVai=1 manda na hora (clique de compra, a página vai sair). Sem ele, espera até 2 s o pixel gravar o cookie _fbp. */
+function gcCapi(nome,id,dados,jaVai){try{var v='';try{v=localStorage.getItem('gc_vid')||'';}catch(e){}var p={event_name:nome,event_id:id,event_source_url:location.href.slice(0,1500),external_id:v};if(dados)p.custom_data=dados;if(jaVai||gcCookie('_fbp')){gcManda(p);return;}gcFila.push(p);if(!gcRelogio){var ate=Date.now()+2000;gcRelogio=setInterval(function(){if(gcCookie('_fbp')||Date.now()>=ate)gcSolta();},250);}}catch(e){}}
+function gcEv(tipo,nome,dados,jaVai){var id=nome+'.'+Date.now().toString(36)+'.'+Math.random().toString(36).slice(2,12);try{fbq(tipo,nome,dados||{},{eventID:id});}catch(e){}gcCapi(nome,id,dados,jaVai);}
+try{window.addEventListener('pagehide',gcSolta);}catch(e){}
 function carregarPixel(){if(window.fbq)return;
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
@@ -31,8 +43,8 @@ t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
 document,'script','https://connect.facebook.net/en_US/fbevents.js');
 var gcVid;try{gcVid=localStorage.getItem('gc_vid');if(!gcVid){gcVid='v'+Date.now().toString(36)+Math.random().toString(36).slice(2,10);localStorage.setItem('gc_vid',gcVid);}}catch(e){}
 fbq('init','810646365137177',gcVid?{external_id:gcVid}:{});
-fbq('track','PageView');
-fbq('track','ViewContent',{content_name:'Meu ManyChat com IA',content_type:'product',value:39.90,currency:'BRL'});
+gcEv('track','PageView');
+gcEv('track','ViewContent',{content_name:'Meu ManyChat com IA',content_type:'product',value:39.90,currency:'BRL'});
 /* Microsoft Clarity (mapa de calor e gravação), mesma regra de cookies do pixel */
 (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
 t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
@@ -596,7 +608,7 @@ section.clara .item ul li::marker{color:#C2410C}
   var extra='';try{var q=new URLSearchParams(location.search);['fbclid','utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){var v=q.get(k);if(v&&v.length<=200)extra+='&'+k+'='+encodeURIComponent(v);});}catch(e){}
   document.querySelectorAll('a.compra').forEach(function(a){
     a.href='https://pay.hotmart.com/U108737816W?sck='+sck+extra;
-    a.addEventListener('click',function(){ try{ if(window.fbq) fbq('trackCustom','CliqueComprar',{origem:sck,produto:'manychat'}); }catch(e){} });
+    a.addEventListener('click',function(){ try{ if(window.fbq) gcEv('trackCustom','CliqueComprar',{origem:sck,produto:'manychat'},1); }catch(e){} });
   });
   var vt=document.getElementById('video-topo'), bs=document.getElementById('som-topo');
   if(vt && bs){ bs.addEventListener('click',function(){ vt.muted=!vt.muted; if(!vt.muted){ vt.currentTime=0; vt.play(); } bs.textContent=vt.muted?'🔇 Ativar som':'🔊 Som ligado'; bs.setAttribute('aria-pressed',String(!vt.muted)); }); }
