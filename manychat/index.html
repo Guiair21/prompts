@@ -388,6 +388,12 @@ section.clara .item ul li::marker{color:#C2410C}
 .autor{display:grid;grid-template-columns:220px 1fr;gap:28px;align-items:center}
 .autor img{width:100%;border-radius:18px;border:3px solid var(--gold);object-fit:cover;aspect-ratio:4/5}
 @media(max-width:760px){.passos{grid-template-columns:1fr}.autor{grid-template-columns:1fr}.autor img{max-width:240px}}
+
+/* capa: prova do autor */
+.prova{margin-top:26px;padding-top:20px;border-top:1px solid var(--pearl-08);display:flex;align-items:center;gap:14px}
+.prova-foto{width:56px;height:56px;flex:0 0 56px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.prova-txt{display:flex;flex-direction:column;font-size:14px;line-height:1.35;color:var(--pearl-70);max-width:40ch}
+.prova-txt strong{font-size:15px}
 </style>
 </head>
 <body>
@@ -399,11 +405,14 @@ section.clara .item ul li::marker{color:#C2410C}
       <div class="kicker">Manual + prompts + aulas · Instagram e Claude Code</div>
       <h1 style="margin-top:16px">Comentou a palavra. <span class="ia">Recebeu a DM.</span></h1>
       <p class="sub"><strong>Meu ManyChat com IA</strong> é o guia pra você montar a sua própria DM automática no Instagram com o Claude Code. Sem mensalidade de ManyChat. E com a chave da sua conta guardada do jeito certo.</p>
-      <p class="mote">O Claude escreve o código. Você clica onde só você pode clicar.</p>
       <div class="acao">
-        <a class="cta compra" href="https://pay.hotmart.com/U108737816W?sck=lp">Quero montar a minha</a>
+        <a class="cta compra" href="https://pay.hotmart.com/U108737816W?sck=lp">Quero montar a minha <span class="preco">R$ 39,90</span></a>
       </div>
       <div class="selos"><span>Acesso imediato</span><span>Garantia de 7 dias</span><span>Pagamento pela Hotmart</span></div>
+      <div class="prova">
+        <img class="prova-foto" src="../ebook/img/retrato-quem.jpg" alt="Guilherme Carlos da Silva" width="56" height="56">
+        <div class="prova-txt"><strong>Guilherme Carlos da Silva</strong><span>O robô do vídeo responde as DMs do @euguicarlos desde 17 de outubro. O manual é esse caminho.</span></div>
+      </div>
     </div>
     <div class="livro">
       <video id="video-topo" src="img/dm-chegando.mp4" poster="img/dm-chegando.jpg" autoplay muted loop playsinline preload="auto" width="540" height="960" aria-label="Vídeo: alguém comenta a palavra num post e a DM com o link chega sozinha"></video>
