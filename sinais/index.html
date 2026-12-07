@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Os 8 sinais de texto de IA · @euguicarlos</title>
+<meta name="description" content="Os 8 sinais de que um post foi escrito por IA, segundo Evan Edinger, e como corrigir cada um.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0B0B0B;--coal:#1C1C1C;--cream:#FFF8AF;--pearl:#EAEAEA;
+  --pearl-70:rgba(234,234,234,.7);--pearl-45:rgba(234,234,234,.45);--pearl-16:rgba(234,234,234,.16);--pearl-08:rgba(234,234,234,.08);
+  --sans:"Jost",ui-sans-serif,system-ui,sans-serif;--serif:"Cormorant Garamond",Georgia,serif;--gut:clamp(20px,3.4vw,56px);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--pearl);font-family:var(--sans);font-weight:300;font-size:15px;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+#grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.35;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+header{position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:95;display:flex;align-items:center;gap:24px;max-width:calc(100vw - 32px);
+  padding:9px 9px 9px 20px;border-radius:999px;background:rgba(28,28,28,.55);border:1px solid var(--pearl-08);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+header .brand{display:flex;align-items:center;gap:9px;font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:var(--pearl);text-decoration:none}
+header .brand img{width:22px;height:22px;display:block}
+.btn{display:inline-block;padding:10px 20px;border-radius:999px;border:1px solid var(--pearl-16);color:var(--pearl);text-decoration:none;font-size:11.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;transition:background .3s,color .3s,border-color .3s}
+.btn:hover{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+@media(max-width:640px){header{gap:14px}}
+main{position:relative;z-index:10;max-width:720px;margin:0 auto;padding:118px var(--gut) 72px}
+.em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--cream)}
+.snum{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.snum span,.kicker{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--pearl-45)}
+h1{font-size:clamp(36px,5.4vw,64px);font-weight:600;letter-spacing:-.018em;line-height:1.04;overflow-wrap:anywhere}
+.apoio,.lead{margin-top:18px;font-size:17px;line-height:1.65;color:var(--pearl-70);max-width:58ch}
+.apoio{font-family:var(--serif);font-style:italic;font-size:24px;line-height:1.3;color:var(--cream)}
+p{color:var(--pearl-70);font-size:15.5px}
+a{color:var(--cream)}
+.passos,.nota{margin-top:26px;padding:20px 22px;border:1px solid var(--pearl-08);border-radius:14px;background:linear-gradient(160deg,rgba(28,28,28,.72),rgba(11,11,11,.5));font-size:15px}
+.passos ol,.passo ol{padding-left:22px;display:grid;gap:8px}
+.passos li::marker,.passo li::marker{color:var(--cream);font-weight:600}
+.passos .dica{margin-top:12px;font-size:13.5px;color:var(--pearl-45)}
+section{margin-top:56px;padding-top:30px;border-top:1px solid var(--pearl-08)}
+section img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--pearl-08);filter:saturate(.92) contrast(1.04)}
+.vezes{font-family:var(--serif);font-style:italic;font-size:24px;color:var(--cream)}
+h2{margin:16px 0 10px;font-family:var(--serif);font-weight:600;font-size:32px;line-height:1.1;letter-spacing:0;color:var(--pearl)}
+.credito{font-size:13.5px;color:var(--pearl-45);margin-top:6px}
+h3{font-size:10.5px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--pearl-45);margin:24px 0 8px}
+pre{white-space:pre-wrap;word-break:break-word;font-family:var(--sans);font-size:14.5px;line-height:1.55;background:var(--coal);border:1px solid var(--pearl-08);border-radius:12px;padding:16px 18px;color:var(--pearl)}
+pre.cmd,.skill pre{font-family:ui-monospace,Consolas,monospace;font-size:13.5px}
+button{margin-top:10px;width:100%;height:48px;border:1px solid var(--pearl-16);border-radius:999px;background:transparent;color:var(--pearl);font:500 11.5px var(--sans);letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+button:hover{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+button.ok{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.passo{font-size:14.5px}
+footer{margin-top:64px;padding-top:22px;border-top:1px solid var(--pearl-08);font-size:13.5px;color:var(--pearl-45)}
+footer a{color:var(--pearl-70);text-decoration:none}
+footer a:hover{color:var(--cream)}
+</style>
+</head>
+<body>
+<div id="grain"></div>
+<header>
+  <a class="brand" href="../"><img src="../assets/marca/denodo-cream.svg" alt="Denodo"> Guilherme Silva</a>
+  <a href="https://www.instagram.com/euguicarlos/" class="btn" target="_blank" rel="me">@euguicarlos</a>
+</header>
+<main>
+  <div class="snum"><span>@euguicarlos</span><span>Material da DM · SINAIS</span></div>
+  <h1>Os 8 sinais de que o seu post foi <span class="em">escrito por IA</span></h1>
+  <p class="apoio">Deixa esta lista aberta do lado do rascunho e confere um por um antes de publicar.</p>
+  <div class="nota">
+    Os sinais são do Evan Edinger, no vídeo <a href="https://www.youtube.com/watch?v=9Ch4a6ffPZY" target="_blank" rel="noopener">I Can Spot AI Writing Instantly</a>. Um sinal sozinho não prova nada. O que denuncia é o conjunto, ainda mais quando não tem ninguém no texto.
+  </div>
+
+  <section>
+    <div class="vezes">Sinal 1 de 8</div>
+    <h2>O traço longo no meio da frase</h2>
+    <p>Aparece em quase toda frase, emendando a explicação com a conclusão. Sozinho não prova nada, e o próprio Evan Edinger avisa.</p>
+    <h3>Como corrigir</h3>
+    <div class="passo"><ol><li>Troca por ponto final e abre uma frase nova.</li></ol></div>
+  </section>
+
+  <section>
+    <div class="vezes">Sinal 2 de 8</div>
+    <h2>A frase que nega uma ideia só pra anunciar outra</h2>
+    <p>O post inteiro repete esse molde, sempre com a mesma estrutura de frase paralela.</p>
+    <h3>Como corrigir</h3>
+    <div class="passo"><ol><li>Diz a segunda ideia direto.</li></ol></div>
+  </section>
+
+  <section>
+    <div class="vezes">Sinal 3 de 8</div>
+    <h2>A lista de três arrumadinha</h2>
+    <p>Três itens, um embaixo do outro, cada um com a mesma cara. Grupo ímpar e certinho demais chama atenção.</p>
+    <h3>Como corrigir</h3>
+    <div class="passo"><ol><li>Escreve quantos itens você realmente tem.</li></ol></div>
+  </section>
+
+  <section>
+    <div class="vezes">Sinal 4 de 8</div>
+    <h2>O molde de post de LinkedIn</h2>
+    <p>Gancho de uma frase, uma linha de autoridade, a lista, o efeito e a conclusão. Todo post na mesma ordem.</p>
+    <h3>Como corrigir</h3>
+    <div class="passo"><ol><li>Quebra a ordem. Começa pelo que aconteceu com você.</li></ol></div>
+  </section>
+
+  <section>
+    <div class="vezes">Sinal 5 de 8</div>
+    <h2>Emoji no começo de cada linha</h2>
+    <p>Sozinho pesa pouco. Junto com texto genérico, denuncia.</p>
+    <h3>Como corrigir</h3>
+    <div class="passo"><ol><li>Tira o emoji da frente da frase e deixa um só, no fim, se precisar.</li></ol></div>
+  </section>
+
+  <section>
+    <div class="vezes">Sinal 6 de 8</div>
+    <h2>Vocabulário seguro e vago</h2>
+    <p>Palavras como “inovador”, “soluções práticas” e “elevar”. Servem pra qualquer empresa, então não dizem nada de ninguém.</p>
+    <h3>Como corrigir</h3>
+    <div class="passo"><ol><li>Troca pelo fato e põe o número exato, com a fonte.</li></ol></div>
+  </section>
+
+  <section>
+    <div class="vezes">Sinal 7 de 8</div>
+    <h2>Repetição e preâmbulo inútil</h2>
+    <p>O texto reafirma, esclarece de novo e contextualiza o óbvio antes de chegar ao ponto.</p>
+    <h3>Como corrigir</h3>
+    <div class="passo"><ol><li>Corta a primeira frase. Se o post continua de pé, ela sobrava.</li></ol></div>
+  </section>
+
+  <section>
+    <div class="vezes">Sinal 8 de 8</div>
+    <h2>Não tem ninguém no texto</h2>
+    <p>Ele fala de tudo e nunca de quem escreveu. Nenhuma história sua aparece, nem uma tangente.</p>
+    <h3>Como corrigir</h3>
+    <div class="passo"><ol><li>Pergunta pro seu rascunho: onde eu estou nesse texto?</li></ol></div>
+  </section>
+
+  <section>
+    <div class="vezes">Antes de publicar</div>
+    <h2>A pergunta que resolve o sinal 8</h2>
+    <p>Lê o rascunho e pergunta: onde eu estou nesse texto? Se a resposta for "em lugar nenhum", conta o que aconteceu com você antes de qualquer lista.</p>
+  </section>
+
+  <!-- e-book: bloco de oferta (05/12/2026) -->
+<section class="ebook-cta" style="padding:56px 20px;border-top:1px solid rgba(234,234,234,.08)">
+  <div style="max-width:720px;margin:0 auto;display:flex;gap:28px;align-items:center;flex-wrap:wrap;background:#141414;border:1px solid rgba(255,194,26,.35);border-radius:22px;padding:28px">
+    <img src="../ebook/img/capa.jpg" alt="Capa do e-book Instrução de Trabalho com IA" width="120" height="170" loading="lazy" style="width:120px;height:auto;border-radius:5px;box-shadow:0 18px 40px -14px rgba(0,0,0,.9);transform:rotate(-3deg);flex:0 0 auto">
+    <div style="flex:1 1 280px;min-width:0">
+      <div style="font:600 12px/1 Jost,system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#FFC21A">E-book · R$ 19,90</div>
+      <p style="margin:10px 0 0;font-family:'Bebas Neue',Jost,sans-serif;font-size:38px;line-height:.98;color:#EAEAEA">Pare de explicar tudo de novo pra IA.</p>
+      <p style="margin:10px 0 0;font-size:16px;line-height:1.5;color:rgba(234,234,234,.75)">Escreva a sua tarefa uma vez e monte um agente que faz do seu jeito. Sem programar, começando no ChatGPT grátis.</p>
+      <a href="../ebook/?o=dm-sinais" style="display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:14px 24px;border-radius:999px;background:#FFC21A;color:#0B0B0B;font:700 14px/1 Jost,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none">Conhecer o e-book →</a>
+    </div>
+  </div>
+</section>
+<section class="manychat-cta" style="padding:0 20px 56px">
+  <div style="max-width:720px;margin:0 auto;display:flex;gap:28px;align-items:center;flex-wrap:wrap;background:#141414;border:1px solid rgba(255,194,26,.35);border-radius:22px;padding:28px">
+    <img src="../manychat/img/dm-chegando.jpg" alt="Celular mostrando a DM automática chegando com o link" width="120" height="213" loading="lazy" style="width:120px;height:auto;border-radius:14px;box-shadow:0 18px 40px -14px rgba(0,0,0,.9);flex:0 0 auto">
+    <div style="flex:1 1 280px;min-width:0">
+      <div style="font:600 12px/1 Jost,system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#FFC21A">Meu ManyChat com IA · R$ 39,90</div>
+      <p style="margin:10px 0 0;font-family:'Bebas Neue',Jost,sans-serif;font-size:38px;line-height:.98;color:#EAEAEA">Esse link chegou por um robô que eu montei.</p>
+      <p style="margin:10px 0 0;font-size:16px;line-height:1.5;color:rgba(234,234,234,.75)">Monte a sua DM automática no Instagram com o Claude Code. Sem mensalidade de ManyChat e com a chave da conta guardada no cofre.</p>
+      <a href="../manychat/?o=dm-sinais" style="display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:14px 24px;border-radius:999px;background:#FFC21A;color:#0B0B0B;font:700 14px/1 Jost,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none">Quero montar a minha →</a>
+    </div>
+  </div>
+</section>
+<footer>
+    Testo inteligência artificial em conteúdo de verdade e conto se deu certo. @euguicarlos
+  </footer>
+</main>
+<script>
+  document.querySelectorAll('button[data-alvo]').forEach(b => {
+    b.addEventListener('click', async () => {
+      const txt = document.getElementById(b.dataset.alvo).innerText;
+      try { await navigator.clipboard.writeText(txt); } catch (e) {
+        const t = document.createElement('textarea'); t.value = txt; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove();
+      }
+      b.textContent = 'Copiado'; b.classList.add('ok');
+      setTimeout(() => { b.textContent = 'Copiar comando'; b.classList.remove('ok'); }, 1800);
+    });
+  });
+</script>
+<script src="../assets/consentimento.js" defer></script>
+</body>
+</html>
