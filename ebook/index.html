@@ -375,27 +375,45 @@ section.clara .item ul li::marker{color:#C2410C}
 .cx-c.errado .cx-ic{background:#D92D20}.cx-c.certo .cx-ic{background:#067647}
 @media(max-width:860px){.cx{gap:8px 8px}.cx-cab{font-size:20px}.cx-c{flex-direction:column;align-items:flex-start;font-size:14px;padding:12px}}
 .bonus-bump{margin:18px 0 20px;padding:14px 18px;border:1px dashed var(--gold);border-radius:14px;font-size:16px;line-height:1.5}
+
+/* capa A: livro + prova */
+.livro-3d{max-width:340px;perspective:1400px}
+.livro-3d img{width:100%;height:auto;display:block;border-radius:4px 10px 10px 4px;transform:rotateY(-14deg) rotateX(3deg);transform-origin:left center;
+  box-shadow:inset 6px 0 10px -4px rgba(0,0,0,.5),28px 40px 70px -20px rgba(0,0,0,.95),0 0 0 1px var(--pearl-08),0 0 120px -30px rgba(255,194,26,.35)}
+.livro-mob{display:none}
+.prova{margin-top:26px;padding-top:20px;border-top:1px solid var(--pearl-08);display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.prova-foto{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.prova-txt{display:flex;flex-direction:column;font-size:14px;line-height:1.35;color:var(--pearl-70);max-width:34ch}
+.prova-txt strong{font-size:15px}
+.prova-selos{display:flex;align-items:center;gap:14px;opacity:.75}
+@media(max-width:860px){
+  .livro-3d{display:none}
+  .livro-mob{display:block;max-width:190px;margin:24px auto 0}
+  .livro-mob img{width:100%;height:auto;border-radius:4px;box-shadow:0 30px 60px -20px rgba(0,0,0,.95),0 0 80px -20px rgba(255,194,26,.35)}
+}
 </style>
 </head>
 <body>
 <div id="grain"></div>
 
 <div class="wrap">
-  <header class="hero" id="topo">
+  <header class="hero hero-a" id="topo">
     <div>
       <div class="kicker">E-book · Método da fábrica para IA</div>
       <h1 style="margin-top:16px">Pare de explicar tudo de novo pra <span class="ia">IA</span>.</h1>
       <p class="sub"><strong>Instrução de Trabalho com IA</strong> é o livro e as ferramentas pra transformar a tarefa que mais te come tempo num agente que faz do seu jeito. Sem programar. Começa no ChatGPT grátis que você já usa.</p>
-      <p class="mote">Ensina uma vez. Corrige quando precisar. Ele reaproveita toda vez.</p>
+      <div class="livro-mob"><img src="img/capa.jpg" alt="Capa do e-book Instrução de Trabalho com IA" width="600" height="900"></div>
       <div class="acao">
-        <a class="cta compra" href="https://pay.hotmart.com/E108383329P?sck=lp&checkoutMode=10">Quero o meu agente</a>
+        <a class="cta compra" href="https://pay.hotmart.com/E108383329P?sck=lp&checkoutMode=10">Quero o meu agente <span class="preco">R$ 19,90</span></a>
       </div>
       <div class="selos"><span>Acesso imediato</span><span>Garantia de 7 dias</span><span>Pagamento pela Hotmart</span></div>
+      <div class="prova">
+        <img class="prova-foto" src="img/retrato-quem.jpg" alt="Guilherme Carlos da Silva" width="56" height="56">
+        <div class="prova-txt"><strong>Guilherme Carlos da Silva</strong><span>Dez anos de marketing. 5 certificações da Anthropic e 1 do Google Cloud.</span></div>
+        <div class="prova-selos"><img src="img/logo-anthropic.svg" alt="Anthropic" height="12"><img src="img/logo-google-cloud.svg" alt="Google Cloud" height="18"></div>
+      </div>
     </div>
-    <div class="livro">
-      <video id="video-topo" src="img/motion-topo.mp4" poster="img/motion-topo.jpg" autoplay muted loop playsinline preload="auto" width="540" height="960" aria-label="Vídeo do e-book: toda semana você explica tudo de novo para a IA"></video>
-      <button type="button" class="som" id="som-topo" aria-pressed="false">🔇 Ativar som</button>
-    </div>
+    <div class="livro livro-3d"><img src="img/capa.jpg" alt="Capa do e-book Instrução de Trabalho com IA" width="600" height="900"></div>
   </header>
 </div>
 
