@@ -29,7 +29,8 @@ n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
 n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
 document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init','810646365137177');
+var gcVid;try{gcVid=localStorage.getItem('gc_vid');if(!gcVid){gcVid='v'+Date.now().toString(36)+Math.random().toString(36).slice(2,10);localStorage.setItem('gc_vid',gcVid);}}catch(e){}
+fbq('init','810646365137177',gcVid?{external_id:gcVid}:{});
 fbq('track','PageView');
 fbq('track','ViewContent',{content_name:'Instrução de Trabalho com IA',content_type:'product',value:19.90,currency:'BRL'});
 /* Microsoft Clarity (mapa de calor e gravação), mesma regra de cookies do pixel */
@@ -728,8 +729,10 @@ section.clara .item ul li::marker{color:#C2410C}
   var o='';
   try{ o=(new URLSearchParams(location.search).get('o')||'').toLowerCase().replace(/[^a-z0-9-]/g,'').slice(0,20); }catch(e){}
   var sck=o?'lp_'+o:'lp';
+  /* Leva o clique do anúncio (fbclid) e as UTMs até o checkout, para a Hotmart atribuir a compra ao anúncio certo. */
+  var extra='';try{var q=new URLSearchParams(location.search);['fbclid','utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){var v=q.get(k);if(v&&v.length<=200)extra+='&'+k+'='+encodeURIComponent(v);});}catch(e){}
   document.querySelectorAll('a.compra').forEach(function(a){
-    a.href='https://pay.hotmart.com/E108383329P?sck='+sck+'&checkoutMode=10';
+    a.href='https://pay.hotmart.com/E108383329P?sck='+sck+'&checkoutMode=10'+extra;
     a.addEventListener('click',function(){ try{ if(window.fbq) fbq('trackCustom','CliqueComprar',{origem:sck}); }catch(e){} });
   });
   /* botão de som do vídeo do topo: começa mudo (exigência dos navegadores para tocar sozinho) */
