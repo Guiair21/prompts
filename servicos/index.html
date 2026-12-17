@@ -165,6 +165,14 @@ footer a:hover{color:#fff}
   footer{padding-bottom:84px}
 }
 @media(prefers-reduced-motion:reduce){*{transition-duration:.01s!important;animation:none!important}}
+/* Bloco automático do e-book (assets/consentimento.js): nasceu para página escura; aqui a página é clara. */
+body #eb-cta{max-width:calc(var(--max) - 2*var(--gut));margin:clamp(40px,6vw,80px) auto;box-sizing:border-box;background:var(--noite);border:0;color:#F2F2F0}
+body #eb-cta .eb-kicker{color:var(--acao)}
+body #eb-cta h2{color:#F2F2F0}
+body #eb-cta p{color:var(--noite-2)}
+body #eb-cta .eb-bt{background:var(--acao);color:var(--tinta);max-width:320px}
+body #eb-cta .eb-bt:hover{background:var(--acao-hover)}
+@media(max-width:700px){body #eb-cta{margin-left:var(--gut);margin-right:var(--gut)}}
 </style>
 </head>
 <body>
