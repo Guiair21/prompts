@@ -162,6 +162,7 @@ footer a:hover{color:#fff}
 @media(max-width:860px){
   .wpp-fixo{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:60;justify-content:center;align-items:center;gap:10px;min-height:52px;background:var(--acao);color:var(--tinta);border-radius:2px;font-weight:600;box-shadow:0 10px 28px -8px rgba(0,0,0,.5);transition:transform .35s var(--ease)}
   .wpp-fixo.longe{transform:translateY(140%)}
+  .wpp-fixo{display:none!important}
   footer{padding-bottom:84px}
 }
 @media(prefers-reduced-motion:reduce){*{transition-duration:.01s!important;animation:none!important}}
@@ -173,6 +174,15 @@ body #eb-cta p{color:var(--noite-2)}
 body #eb-cta .eb-bt{background:var(--acao);color:var(--tinta);max-width:320px}
 body #eb-cta .eb-bt:hover{background:var(--acao-hover)}
 @media(max-width:700px){body #eb-cta{margin-left:var(--gut);margin-right:var(--gut)}}
+
+/* redes no topo e botão fixo do WhatsApp (17/12/2026) */
+.ctt{display:flex;align-items:center;gap:14px}
+.ctt a.soc{padding:8px 0;display:inline-flex}
+.ctt a.soc svg{width:18px;height:18px}
+.wa-bola{position:fixed;right:18px;bottom:18px;z-index:70;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px -8px rgba(0,0,0,.45);transition:transform .2s}
+.wa-bola:hover{transform:scale(1.07)}
+.wa-bola svg{width:30px;height:30px}
+@media(max-width:700px){.wa-bola{right:14px;bottom:14px;width:52px;height:52px}}
 </style>
 </head>
 <body>
@@ -183,7 +193,7 @@ body #eb-cta .eb-bt:hover{background:var(--acao-hover)}
   <div class="wrap">
     <nav aria-label="Seções"><a href="#como">Como funciona</a><a href="#portfolio">Portfólio</a><a href="#socios">Sócios</a><a href="../">Início</a></nav>
     <a class="marca" href="../">Guilherme<br>Carlos</a>
-    <div class="ctt"><a href="https://wa.me/5541985252021?text=Oi%2C%20Guilherme%21%20Vim%20pela%20p%C3%A1gina%20de%20servi%C3%A7os%20e%20quero%20conversar%20sobre%20a%20minha%20empresa." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.2A8.5 8.5 0 1 1 20.5 11.6Z" stroke-linejoin="round"/></svg>Contato</a></div>
+    <div class="ctt"><a href="https://wa.me/5541985252021?text=Oi%2C%20Guilherme%21%20Vim%20pela%20p%C3%A1gina%20de%20servi%C3%A7os%20e%20quero%20conversar%20sobre%20a%20minha%20empresa." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.2A8.5 8.5 0 1 1 20.5 11.6Z" stroke-linejoin="round"/></svg>Contato</a><a class="soc" href="https://www.instagram.com/euguicarlos/" target="_blank" rel="noopener" aria-label="Instagram @euguicarlos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a class="soc" href="https://www.linkedin.com/in/guilherme-carlos-da-silva-3674082a9/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4z"/></svg></a></div>
   </div>
 </header>
 
@@ -366,5 +376,6 @@ body #eb-cta .eb-bt:hover{background:var(--acao-hover)}
 })();
 </script>
 <script src="../assets/consentimento.js?v=2" defer></script>
+<a class="wa-bola" href="https://wa.me/5541985252021?text=Oi%2C%20Guilherme%21%20Vim%20pelo%20site%20e%20quero%20conversar." target="_blank" rel="noopener" aria-label="Falar comigo no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg></a>
 </body>
 </html>
