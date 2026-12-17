@@ -137,7 +137,7 @@ section.bloco{padding:clamp(64px,8vw,120px) 0;border-bottom:1px solid var(--linh
 .preco .valor{display:block;font-weight:800;font-size:clamp(46px,5vw,66px);letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
 .preco .btn{margin-top:16px;width:100%;justify-content:center}
 .preco small{display:block;margin-top:10px;color:var(--noite-2);font-size:13px}
-.prateleira{margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.prateleira{margin-top:12px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .item{display:grid;grid-template-columns:1fr auto;gap:4px 20px;align-items:center;border:1px solid var(--linha);border-radius:4px;padding:22px 24px;background:#fff;transition:border-color .25s,transform .35s var(--ease)}
 .item:hover{border-color:var(--tinta);transform:translateY(-2px)}
 .item h3{font-size:21px;font-weight:600;letter-spacing:-.02em}
@@ -321,6 +321,7 @@ header nav a{white-space:nowrap}
       <div class="preco"><span class="valor">R$&nbsp;19,90</span><a class="btn acao" href="ebook/?o=home">Quero o e-book</a><small>Garantia de 7 dias</small></div>
     </div>
     <div class="prateleira">
+      <a class="item" href="curso/?o=home"><h3>Kit Social Media com IA + Aulas</h3><p>As 15 skills e 19 aulas em vídeo com o caso real, do comentário ao anúncio · garantia de 7 dias</p><span class="valor">R$&nbsp;97,90</span></a>
       <a class="item" href="kit/?o=home"><h3>Kit Social Media com IA</h3><p>15 skills em português pro Claude Code · garantia de 7 dias</p><span class="valor">R$&nbsp;47</span></a>
       <a class="item" href="manychat/?o=home"><h3>Meu ManyChat com IA</h3><p>A sua DM automática com o Claude Code, sem mensalidade · garantia de 7 dias</p><span class="valor">R$&nbsp;39,90</span></a>
     </div>
