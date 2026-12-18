@@ -144,6 +144,9 @@ section.bloco{padding:clamp(64px,8vw,120px) 0;border-bottom:1px solid var(--linh
 .item p{grid-column:1;color:var(--tinta-3);font-size:14.5px}
 .item .valor{grid-row:1/3;grid-column:2;font-size:28px;font-weight:300;letter-spacing:-.03em;white-space:nowrap}
 @media(max-width:900px){.oferta{grid-template-columns:1fr}.preco{text-align:left;min-width:0}.prateleira{grid-template-columns:1fr}}
+.oferta-kit{grid-template-columns:minmax(0,1.05fr) minmax(0,1.2fr) auto;gap:clamp(24px,3vw,44px)}
+.oferta.oferta-kit img{width:100%;height:auto;transform:none}
+@media(max-width:900px){.oferta-kit{grid-template-columns:minmax(0,1fr)}}
 .testes{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,6vw,96px)}
 .lista{list-style:none}
 .lista li{display:grid;grid-template-columns:1fr auto;align-items:center;gap:16px;border-bottom:1px solid var(--linha)}
@@ -326,17 +329,17 @@ header nav a{white-space:nowrap}
   <div class="wrap">
     <h2 class="tit">Faça <mark>sozinho.</mark></h2>
     <p class="sub">O que eu uso no meu trabalho, explicado pra você aplicar no seu. Pagamento pela Hotmart, acesso na hora e garantia de 7 dias em todos.</p>
-    <div class="oferta">
-      <img src="assets/home/capa-ebook.webp" alt="Capa do e-book Instrução de Trabalho com IA" width="360" height="509" loading="lazy">
+    <div class="oferta oferta-kit">
+      <img src="assets/home/kit-aulas.webp" alt="Kit Social Media com IA + Aulas: aulas no notebook e no celular, apostilas e a caixa do kit" width="900" height="426" loading="lazy">
       <div>
-        <h3>Pare de explicar tudo de novo pra IA.</h3>
-        <p>E-book Instrução de Trabalho com IA: escreva a sua tarefa uma vez e monte um agente que faz do seu jeito. Sem programar, começando no ChatGPT grátis.</p>
-        <p class="add">No checkout dá pra levar junto as 10 Instruções de Trabalho prontas pro ChatGPT por R$&nbsp;13,99. É opcional.</p>
+        <h3>Veja o post sendo feito, do comentário ao anúncio.</h3>
+        <p>Kit Social Media com IA + Aulas: 15 skills em português e 19 aulas curtas em que eu faço cada etapa na sua frente, com um caso real do meu perfil.</p>
+        <p class="add">As skills vêm em versão pro Claude e pro Codex.</p>
       </div>
-      <div class="preco"><span class="valor">R$&nbsp;19,90</span><a class="btn acao" href="ebook/?o=home">Quero o e-book</a><small>Garantia de 7 dias</small></div>
+      <div class="preco"><span class="valor">R$&nbsp;97,90</span><a class="btn acao" href="curso/?o=home">Quero o kit com as aulas</a><small>Garantia de 7 dias</small></div>
     </div>
     <div class="prateleira">
-      <a class="item" href="curso/?o=home"><h3>Kit Social Media com IA + Aulas</h3><p>15 skills em versão pro Claude e pro Codex, e 19 aulas em vídeo com o caso real · garantia de 7 dias</p><span class="valor">R$&nbsp;97,90</span></a>
+      <a class="item" href="ebook/?o=home"><h3>Instrução de Trabalho com IA</h3><p>E-book pra montar um agente que faz do seu jeito, começando no ChatGPT grátis · garantia de 7 dias</p><span class="valor">R$&nbsp;19,90</span></a>
       <a class="item" href="kit/?o=home"><h3>Kit Social Media com IA</h3><p>15 skills em português pro Claude Code · garantia de 7 dias</p><span class="valor">R$&nbsp;47</span></a>
       <a class="item" href="manychat/?o=home"><h3>Meu ManyChat com IA</h3><p>A sua DM automática com o Claude Code, sem mensalidade · garantia de 7 dias</p><span class="valor">R$&nbsp;39,90</span></a>
     </div>
